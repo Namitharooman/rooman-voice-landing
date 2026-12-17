@@ -504,6 +504,113 @@ section:not(.on) *{animation-play-state:paused!important}
   .mobile-demo.show{transform:none}
   .mobile-demo .btn{width:100%}
 }
+
+/* ======== Design elements borrowed from the AI CSO page (layout and style only, no copy) ======== */
+/* floating pill navigation */
+.nav{top:14px;padding:0 12px;border:0;background:none!important;box-shadow:none!important;backdrop-filter:none}
+.nav .wrap{height:64px;max-width:1160px;padding:0 10px 0 24px;gap:20px;border-radius:999px;background:rgba(250,250,250,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(228,228,228,.95);box-shadow:0 14px 40px -14px rgba(26,28,30,.4)}
+.nav .l-dark{opacity:1!important}.nav .l-light{opacity:0!important}
+.nav nav{gap:22px;font-size:.9rem}
+.nav nav a,.nav.scrolled nav a{color:var(--navy);opacity:1}
+.nav .btn-ghost,.nav.scrolled .btn-ghost{color:var(--navy);border-color:var(--navy);background:transparent}
+.nav .btn-ghost:hover,.nav.scrolled .btn-ghost:hover{background:var(--navy);color:#fff}
+.burger,.nav.scrolled .burger{color:var(--navy);border-color:var(--line)}
+/* uppercase tracked buttons */
+.btn{text-transform:uppercase;letter-spacing:.07em;font-size:.86rem}
+.btn-sm{font-size:.8rem}
+/* hero as an inset rounded panel */
+.hero{width:min(1240px,calc(100% - 24px));margin:92px auto 0;border-radius:48px;padding:76px 0 150px}
+.hero .wrap{padding:0 44px}
+.hero h1{line-height:1.16}
+.hero .eyebrow{color:var(--orange)}
+.f2{right:-24px}.f4{right:-16px}
+.hero h1 .accent{display:inline;background:var(--orange);color:var(--ink);border-radius:.22em;padding:0 .16em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.proof span{border:0;color:#fff;text-transform:uppercase;letter-spacing:.09em;font-size:.72rem;font-weight:800;padding:9px 16px}
+.proof span:nth-child(1){background:var(--green)}
+.proof span:nth-child(2){background:#CF3E2A}
+.proof span:nth-child(3){background:var(--peri)}
+.proof svg{color:#fff}
+/* coloured status pills */
+.tag{background:var(--navy);color:#fff;text-transform:uppercase;letter-spacing:.08em;font-size:.66rem;font-weight:800;padding:6px 12px}
+.tag.g{background:var(--green);color:#fff}
+.tag.o{background:#CF3E2A;color:#fff}
+.con-top .tag{background:#1d2026;color:#c9cbd6}
+/* split section headers: heading left, intro right */
+.sec-head{max-width:none;display:grid;grid-template-columns:1.1fr .9fr;gap:6px 56px;align-items:end}
+.sec-head .eyebrow{grid-column:1/-1}
+.sec-head h2{max-width:none}
+.sec-head p{margin-top:0;max-width:none;align-self:end}
+/* numbered columns with an orange rule */
+.strip{padding:96px 0 10px}
+.strip-grid{counter-reset:s;border:0;gap:40px}
+.strip-item{counter-increment:s;display:block;padding:22px 0 0;border-top:3px solid var(--orange)}
+.strip-item+.strip-item{border-left:0}
+.strip-item:before{content:"0" counter(s);display:block;color:#B35F00;font-weight:800;font-size:.85rem;letter-spacing:.12em;margin-bottom:12px}
+.strip-item .ic{display:none}
+.strip-item h3{font-size:1.9rem;line-height:1;margin-bottom:12px}
+/* inset rounded dark panels */
+.sup,.price{width:min(1240px,calc(100% - 24px));margin-left:auto;margin-right:auto;border-radius:48px}
+/* templates: large coloured panels holding white mini-app cards */
+.t{border-radius:40px;padding:34px;min-height:0}
+.t1{background:#F9D460;color:#3a3320}.t1 h3{color:var(--ink)}
+.t2{background:#7DCA86;color:#16361e}
+.t3{background:#EB9288;color:#3d1712;border:0;box-shadow:none}.t3 h3{color:var(--ink)}
+.t3 .lab{color:var(--ink)!important}
+.t4{background:var(--ink);color:#c9cbd1}.t4 h3{color:#fff}
+.t .vis{background:#fff;border-radius:24px;padding:20px;margin-top:26px;color:var(--ink);box-shadow:0 22px 34px -22px rgba(0,0,0,.45)}
+.t1 .t-in{margin-top:26px;grid-template-columns:.9fr 1.1fr;align-items:center}
+.doc{background:#fff;border:1px solid var(--line);box-shadow:none;transform:rotate(-2deg)}
+.bub2{background:var(--card);color:var(--ink)}
+.bub2.r{background:var(--ink);color:#fff}
+.slot{background:var(--card);color:var(--ink)}
+.slot.x{opacity:.45}
+.hn{box-shadow:none;background:var(--card)}
+.t-in.vis{display:grid}
+/* final call to action as a cream panel */
+.final{padding:30px 0 70px}
+.final .wrap{max-width:1240px;width:calc(100% - 24px);padding:84px 24px 76px;background:var(--cream);border:1px solid var(--line);border-radius:48px}
+/* footer: inset ink panel with the official wordmark watermark */
+footer{width:min(1240px,calc(100% - 24px));margin:0 auto 12px;border-radius:48px}
+footer .wrap{padding:0 44px}
+footer .wm{position:static;transform:none;width:100%;height:auto;opacity:1;filter:none;margin:6px 0 0;display:block}
+.foot{padding-top:60px}
+@media(max-width:1180px){
+  .nav nav{display:none}
+  .nav .actions{margin-left:auto}
+  .burger{display:inline-flex}
+  .drawer.open{display:grid;position:absolute;top:72px;left:12px;right:12px;background:#fff;border-radius:26px;box-shadow:var(--sh-lg);padding:14px;gap:2px}
+  .drawer a{padding:14px 16px;border-radius:12px;text-decoration:none;color:var(--navy);font-weight:700}
+  .drawer a:hover{background:var(--card)}
+}
+@media(max-width:1060px){
+  .sec-head{grid-template-columns:1fr}
+  .sec-head p{margin-top:14px}
+  .hero{padding:60px 0 120px}
+  .strip-grid{gap:28px}
+  .t1 .t-in{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+  .nav{top:10px;padding:0 10px}
+  .nav .wrap{height:58px;padding:0 8px 0 16px}
+  .nav .wrap{gap:8px}
+  .logo{width:100px;height:26px}.logo img{height:26px}
+  .nav .btn-sm{padding:0 12px;font-size:.68rem;letter-spacing:.04em;min-height:40px}
+  .burger{width:40px;height:40px}
+  .hero{margin-top:78px;border-radius:32px;padding:36px 0 100px}
+  .hero .wrap{padding:0 20px}
+  .btn{font-size:.82rem;letter-spacing:.06em}
+  .mobile-demo .btn{font-size:.74rem;letter-spacing:.03em;padding:0 14px}
+  .sup,.price,footer{border-radius:32px}
+  .final .wrap{border-radius:32px;padding:56px 18px 52px}
+  .t{border-radius:30px;padding:24px}
+  .strip{padding-top:64px}
+  .strip-item h3{font-size:1.6rem}
+  footer .wrap{padding:0 22px}
+  .t .vis{padding:14px}
+  .hn{padding:8px 9px;font-size:.7rem}.hn small{font-size:.6rem}
+  .hl{min-width:6px}
+  footer{padding-bottom:84px}
+}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
@@ -887,8 +994,7 @@ section:not(.on) *{animation-play-state:paused!important}
 
 <!-- ============ FOOTER ============ -->
 <footer>
-  <img class="wm" src="assets/Rooman_Logo_Light_on_Dark_1048px.png" alt="" aria-hidden="true">
-  <div class="wrap">
+    <div class="wrap">
     <div class="foot">
       <div>
         <img src="assets/Rooman_Logo_Light_on_Dark_1048px.png" alt="Rooman Technologies" width="138" height="36">
@@ -899,6 +1005,7 @@ section:not(.on) *{animation-play-state:paused!important}
       <div><h4>Get started</h4><a href="https://voice.rooman.com/#talk" data-demo>Talk to the agent</a><a href="https://voice.rooman.com/signup">Start free</a><a href="https://voice.rooman.com/login">Log in</a></div>
       <div><h4>Company</h4><a href="https://rooman.com" rel="noopener">Rooman Technologies</a><a href="https://voice.rooman.com">voice.rooman.com</a></div>
     </div>
+    <img class="wm" src="assets/Rooman_Wordmark_Watermark.svg" alt="" aria-hidden="true" width="1328" height="275">
     <div class="legal"><span>© Rooman Technologies. All rights reserved.</span><span>Sample calls on this page are illustrative.</span></div>
   </div>
 </footer>
