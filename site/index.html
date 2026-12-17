@@ -85,10 +85,6 @@ h3{font-size:1.05rem;letter-spacing:0}
   border-radius:0 0 64px 64px;overflow:hidden}
 .spectrum{position:absolute;left:0;right:0;bottom:0;height:120px;display:flex;align-items:flex-end;gap:5px;padding:0 10px;opacity:.5;pointer-events:none;mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}
 .spectrum i{flex:1;min-width:2px;border-radius:3px 3px 0 0;height:calc(var(--h)*1%);transform-origin:bottom;background:linear-gradient(180deg,rgba(244,148,38,.9),rgba(140,146,224,.15));animation:bar 1.6s ease-in-out infinite;animation-delay:var(--d)}
-.btn-tour{background:transparent;color:#fff;padding:0 18px 0 8px;border-color:transparent}
-.btn-tour .hp{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.14);display:grid;place-items:center;transition:background .2s,color .2s}
-.btn-tour:hover .hp{background:var(--orange);color:var(--ink)}
-.btn-tour:hover{transform:none}
 .hero .grid-bg{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1.2px);background-size:30px 30px;mask-image:radial-gradient(ellipse at 60% 40%,#000 10%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 60% 40%,#000 10%,transparent 70%)}
 .hero .net{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
 .net line{stroke:rgba(255,255,255,.16);stroke-width:1}
@@ -435,50 +431,6 @@ footer .wm{position:absolute;left:50%;bottom:-40px;transform:translateX(-50%);wi
 .foot a:hover{color:var(--orange);transform:translateX(4px)}
 .legal{border-top:1px solid #2b2e35;padding:22px 0 30px;font-size:.84rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;position:relative}
 
-/* ---------- voice tour ---------- */
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.tour-fab{position:fixed;right:20px;bottom:20px;z-index:75;display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 20px 0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:var(--navy);color:#fff;font-weight:700;box-shadow:0 14px 34px -10px rgba(39,43,105,.7);transform:translateY(120px);opacity:0;pointer-events:none;transition:transform .35s,opacity .35s,background .2s}
-.tour-fab.show{transform:none;opacity:1;pointer-events:auto}
-.tour-fab:hover{background:var(--navy-d)}
-.tour-fab:focus-visible,.tb:focus-visible,.tour-tr button:focus-visible,.tour-x:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-.tour-fab .hp{width:30px;height:30px;border-radius:50%;background:var(--orange);color:var(--ink);display:grid;place-items:center}
-.tour-fab svg{width:17px;height:17px}
-body.touring .tour-fab{transform:translateY(120px);opacity:0;pointer-events:none}
-.tour-frame{position:fixed;z-index:66;pointer-events:none;border:3px solid var(--orange);border-radius:30px;box-shadow:0 0 0 8px rgba(244,148,38,.22),0 0 70px rgba(244,148,38,.35);opacity:0;transition:opacity .4s}
-.tour-frame.on{opacity:1}
-.tour{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(660px,calc(100% - 24px));z-index:90;background:rgba(22,24,52,.95);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:#dfe0f0;border:1px solid rgba(255,255,255,.16);border-radius:26px;box-shadow:0 30px 70px -18px rgba(0,0,0,.65);padding:14px 16px;display:grid;gap:10px;animation:tin .4s both}
-.tour[hidden],.tour-tr[hidden]{display:none!important}
-@keyframes tin{from{opacity:0;transform:translate(-50%,24px)}}
-.tour-top{display:flex;align-items:center;gap:12px}
-.tour-ic{width:38px;height:38px;border-radius:12px;background:var(--orange);color:var(--ink);display:grid;place-items:center;flex:none}
-.tour-ic svg{width:20px;height:20px}
-.tour-ti{min-width:0;flex:1}
-.tour-ti small{display:block;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#a8abd2}
-.tour-ti b{display:block;color:#fff;font-size:1.02rem;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tour-ti .eq{display:none}
-.tour-x,.tour-trb{border:1px solid rgba(255,255,255,.2);background:transparent;color:#fff;border-radius:999px;min-height:40px;padding:0 14px;font-size:.82rem;font-weight:700;display:inline-flex;align-items:center;gap:6px;transition:background .2s}
-.tour-x:hover,.tour-trb:hover{background:rgba(255,255,255,.12)}
-.tour-prog{height:6px;border-radius:99px;background:rgba(255,255,255,.14);overflow:hidden}
-.tour-prog i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--orange),#ffcf8f);transition:width .6s ease}
-.tour-ctrl{display:flex;align-items:center;justify-content:center;gap:10px}
-.tb{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;display:grid;place-items:center;transition:background .2s,transform .15s}
-.tb:hover:not(:disabled){background:rgba(255,255,255,.2)}
-.tb:disabled{opacity:.35;cursor:default}
-.tb svg{width:20px;height:20px}
-.tb.main{width:56px;height:56px;background:var(--orange);color:var(--ink);border-color:var(--orange)}
-.tb.main:hover:not(:disabled){background:#ffab4d;transform:scale(1.05)}
-.tb .i-pause,.tb .i-mute{display:none}
-.tb.pl .i-play{display:none}.tb.pl .i-pause{display:block}
-.tb.mu .i-vol{display:none}.tb.mu .i-mute{display:block}
-.tour-note{font-size:.74rem;color:#9a9dc6;text-align:center;line-height:1.4}
-.tour-tr{max-height:min(38vh,300px);overflow:auto;border-radius:16px;background:rgba(255,255,255,.06);padding:6px;overscroll-behavior:contain}
-.tour-tr ol{list-style:none;padding:0;margin:0;display:grid;gap:2px}
-.tour-tr button{width:100%;text-align:left;background:transparent;border:0;color:#c9cbe4;border-radius:12px;padding:10px 12px;font-size:.88rem;line-height:1.5}
-.tour-tr button b{display:block;color:#fff;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
-.tour-tr button:hover{background:rgba(255,255,255,.08)}
-.tour-tr .cur button{background:rgba(244,148,38,.16);box-shadow:inset 3px 0 0 var(--orange);color:#fff}
-body.touring .mobile-demo{transform:translateY(110%)!important}
-
 /* mobile sticky */
 .mobile-demo{display:none}
 
@@ -516,13 +468,7 @@ section:not(.on) *{animation-play-state:paused!important}
   .nav .btn-sm{padding:0 16px;min-height:42px;font-size:.88rem}
   .hero{padding:96px 0 70px;border-radius:0 0 40px 40px}
   .hero .cta .btn{flex:1 1 100%}
-  .btn-tour{justify-content:flex-start;padding-left:10px}
-  .spectrum{height:80px;gap:3px}
-  .tour-fab{right:12px;bottom:86px;min-height:48px}
-  .tour{bottom:10px;padding:12px 12px;border-radius:22px}
-  .tour-ti b{font-size:.95rem}
-  .tour-note{display:none}
-  .tb{width:48px;height:48px}.tb.main{width:58px;height:58px}
+    .spectrum{height:80px;gap:3px}
   .stage{min-height:0;display:block}
   .stage:before,.stage:after{display:none}
   .phone{margin:0 auto;width:min(300px,100%)}
@@ -594,7 +540,6 @@ section:not(.on) *{animation-play-state:paused!important}
   <div class="drawer" id="drawer">
     <a href="#how">How it works</a><a href="#features">Features</a><a href="#control">Live control</a><a href="#languages">Languages</a><a href="#templates">Templates</a><a href="#pricing">Pricing</a>
     <a href="https://voice.rooman.com/signup">Start free</a>
-    <a href="#top" data-tour-start>Take a Voice Tour</a>
   </div>
 </header>
 
@@ -617,8 +562,7 @@ section:not(.on) *{animation-play-state:paused!important}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
           Talk to the agent</a>
         <a class="btn btn-ghost" href="https://voice.rooman.com/signup">Start free</a>
-        <button type="button" class="btn btn-tour" data-tour-start aria-haspopup="true"><span class="hp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></span>Take a Voice Tour</button>
-      </div>
+              </div>
       <p class="note"><span class="dot"></span>Pick an agent, enter your number, and the agent will ring your phone.</p>
       <div class="proof" aria-label="Highlights">
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Answers inbound calls</span>
@@ -952,33 +896,13 @@ section:not(.on) *{animation-play-state:paused!important}
         <p class="tagline">Innovate · Integrate · Empower</p>
       </div>
       <div><h4>Product</h4><a href="#how">How it works</a><a href="#control">Live control</a><a href="#languages">Languages</a><a href="#templates">Templates</a><a href="#pricing">Pricing</a></div>
-      <div><h4>Get started</h4><a href="https://voice.rooman.com/#talk" data-demo>Talk to the agent</a><a href="https://voice.rooman.com/signup">Start free</a><a href="#top" data-tour-start>Take a Voice Tour</a><a href="https://voice.rooman.com/login">Log in</a></div>
+      <div><h4>Get started</h4><a href="https://voice.rooman.com/#talk" data-demo>Talk to the agent</a><a href="https://voice.rooman.com/signup">Start free</a><a href="https://voice.rooman.com/login">Log in</a></div>
       <div><h4>Company</h4><a href="https://rooman.com" rel="noopener">Rooman Technologies</a><a href="https://voice.rooman.com">voice.rooman.com</a></div>
     </div>
     <div class="legal"><span>© Rooman Technologies. All rights reserved.</span><span>Sample calls on this page are illustrative.</span></div>
   </div>
 </footer>
 
-<button type="button" class="tour-fab" id="fab" data-tour-start aria-label="Take a Voice Tour"><span class="hp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></span>Voice tour</button>
-<div class="tour-frame" id="tFrame" aria-hidden="true"></div>
-<section class="tour" id="tour" role="region" aria-label="Voice tour player" hidden>
-  <div class="tour-tr" id="tTr" hidden><ol id="tList"></ol></div>
-  <div class="tour-top">
-    <span class="tour-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v3M6 6v11M10 3v18M14 8v8M18 5v14M22 10v3"/></svg></span>
-    <div class="tour-ti"><small id="tCount">Voice tour</small><b id="tTitle">Welcome</b></div>
-    <button type="button" class="tour-trb" id="tTrBtn" aria-expanded="false" aria-controls="tTr">Transcript</button>
-    <button type="button" class="tour-x" id="tClose" aria-label="Stop the voice tour (Escape)">✕ Stop</button>
-  </div>
-  <div class="tour-prog" id="tProg" role="progressbar" aria-label="Tour progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
-  <div class="tour-ctrl">
-    <button type="button" class="tb" id="tPrev" aria-label="Previous section"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
-    <button type="button" class="tb main" id="tPlay" aria-label="Play tour"><svg class="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><svg class="i-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button>
-    <button type="button" class="tb" id="tNext" aria-label="Next section"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
-    <button type="button" class="tb" id="tMute" aria-label="Mute narration" aria-pressed="false"><svg class="i-vol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4zM15.500 8.500a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg><svg class="i-mute" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6"/></svg></button>
-  </div>
-  <p class="tour-note" id="tNote">Narration uses your browser’s built-in text-to-speech. Arrow keys change section, Escape stops.</p>
-</section>
-<div class="sr" id="tLive" role="status" aria-live="polite"></div>
 <div class="mobile-demo" id="mobDemo"><a class="btn btn-primary" href="https://voice.rooman.com/#talk" data-demo>Talk to the agent · it rings your phone</a></div>
 
 <script>
@@ -1007,7 +931,7 @@ play.addEventListener('click',function(){var on=!play.classList.contains('on');p
 
 /* nav */
 var nav=$('#nav');
-function onScroll(){nav.classList.toggle('scrolled',window.scrollY>40);var md=$('#mobDemo');if(md)md.classList.toggle('show',window.scrollY>520);var fb=$('#fab');if(fb)fb.classList.toggle('show',window.scrollY>420)}
+function onScroll(){nav.classList.toggle('scrolled',window.scrollY>40);var md=$('#mobDemo');if(md)md.classList.toggle('show',window.scrollY>520)}
 onScroll();window.addEventListener('scroll',onScroll,{passive:true});
 var bg=$('#burger'),dr=$('#drawer');
 bg.addEventListener('click',function(){var o=dr.classList.toggle('open');bg.setAttribute('aria-expanded',o);if(o)nav.classList.add('scrolled')});
@@ -1082,115 +1006,6 @@ pills.forEach(function(p){p.addEventListener('click',function(){lockedByUser=tru
 function tick(){if(document.hidden||!$('#languages').classList.contains('on'))return;showLang((li2+1)%4)}
 showLang(0,true);if(!reduce)lt=setInterval(tick,5200);
 
-/* ===================== VOICE TOUR =====================
-   A page-navigation guide read aloud with the browser's built-in text-to-speech
-   (Web Speech API). It is not a Rooman Voice product feature and needs no API key.
-   Falls back to a timed, read-along transcript where speech is unavailable. */
-var STEPS=[
- {t:'Welcome',sel:'.hero-grid',x:'Welcome to Rooman Voice, an AI phone agent from Rooman Technologies. I am a text to speech guide built into this page, and I will walk you through how the product works. You can pause or stop me at any time.'},
- {t:'The AI phone agent',sel:'.hero-grid',x:'Rooman Voice answers incoming calls, and calls leads during the hours your team sets. It detects the caller\u2019s language automatically, so callers can simply start talking. To hear it yourself, press Talk to the agent, and the agent will ring your phone.'},
- {t:'An admissions call',sel:'#demo .win',x:'Here is an example admissions call. A caller asks whether there is a course on weekends. The agent answers using a brochure that your team has uploaded.'},
- {t:'After the call',sel:'#summary',x:'The agent offers to send the brochure on WhatsApp or by email, and schedules a callback at the time the caller prefers. When the call ends, your team receives the recording, the caller\u2019s intent, a lead score out of one hundred, and the next follow up date.'},
- {t:'Live call control',sel:'.sup-grid',x:'Supervisors can watch calls as they happen. They can listen silently, guide the agent without the caller hearing, or take over and speak to the caller directly. You can try the three options on screen.'},
- {t:'Automatic language detection',sel:'.lcard',x:'Rooman Voice detects the caller\u2019s language on its own. English, Hindi, Arabic and Japanese are shown here as examples, and the agent replies in the same language. Callers never have to choose from a menu.'},
- {t:'Agent templates',sel:'.tpl-grid',x:'There are four agent templates to start from: admissions counselling, appointment booking, lead qualification, and customer support.'},
- {t:'Pricing',sel:'#pricing .pipe',x:'Pricing is per minute. The estimated cost depends on the speech to text provider, the language model provider, and the voice provider you select, so there is no single fixed rate.'},
- {t:'Get started',sel:'.final .cta',x:'That is the tour. To hear the agent for yourself, press Talk to the agent, and it will ring your phone. Or press Start free to create an account. Thanks for listening.'}
-];
-STEPS.forEach(function(st){st.sents=st.x.match(/[^.!?]+[.!?]+/g)||[st.x]});
-var synth='speechSynthesis' in window&&'SpeechSynthesisUtterance' in window,voice=null;
-function pickVoice(){
-  if(!synth)return;var vs=speechSynthesis.getVoices();if(!vs.length)return;
-  var en=vs.filter(function(v){return /^en/i.test(v.lang)});
-  voice=en.find(function(v){return /natural|neural|online/i.test(v.name)})||en.find(function(v){return /en[-_]IN/i.test(v.lang)})||en.find(function(v){return /google|samantha|daniel|karen|moira|serena/i.test(v.name)})||en.find(function(v){return /en[-_](GB|US)/i.test(v.lang)})||en[0]||null;
-}
-if(synth){pickVoice();if(speechSynthesis.addEventListener)speechSynthesis.addEventListener('voiceschanged',pickVoice)}
-var T={on:false,i:0,si:0,playing:false,muted:false,tok:0,timer:null,done:false,trigger:null,raf:0};
-var tEl=$('#tour'),tFr=$('#tFrame'),tPlay=$('#tPlay'),tPrev=$('#tPrev'),tNext=$('#tNext'),tMute=$('#tMute'),tTr=$('#tTr'),tTrBtn=$('#tTrBtn'),tList=$('#tList'),tProg=$('#tProg'),tLive=$('#tLive');
-if(!synth)$('#tNote').textContent='Your browser has no speech synthesis, so the tour runs as a timed read-along. Arrow keys change section, Escape stops.';
-tList.innerHTML=STEPS.map(function(st,k){return '<li data-k="'+k+'"><button type="button"><b>'+(k+1)+'. '+st.t+'</b>'+st.x+'</button></li>'}).join('');
-function stopSpeech(){T.tok++;clearTimeout(T.timer);if(synth)speechSynthesis.cancel()}
-function pct(){var st=STEPS[T.i];return Math.min(100,Math.round(((T.i+(T.done?1:T.si/st.sents.length))/STEPS.length)*100))}
-function ui(){
-  var st=STEPS[T.i];
-  $('#tCount').textContent='Voice tour · '+(T.i+1)+' of '+STEPS.length;
-  $('#tTitle').textContent=T.done?'Tour complete':st.t;
-  tPlay.classList.toggle('pl',T.playing);
-  tPlay.setAttribute('aria-label',T.playing?'Pause tour':(T.done?'Replay tour':'Play tour'));
-  tMute.classList.toggle('mu',T.muted);tMute.setAttribute('aria-pressed',T.muted);tMute.setAttribute('aria-label',T.muted?'Unmute narration':'Mute narration');
-  tPrev.disabled=T.i===0;tNext.disabled=T.i===STEPS.length-1;
-  var p=pct();$('i',tProg).style.width=p+'%';tProg.setAttribute('aria-valuenow',p);
-  $$('li',tList).forEach(function(li){var c=+li.dataset.k===T.i;li.classList.toggle('cur',c);if(c){li.setAttribute('aria-current','step');if(!tTr.hidden)li.scrollIntoView({block:'nearest'})}else li.removeAttribute('aria-current')});
-}
-function frameLoop(){
-  if(!T.on)return;
-  var el=$(STEPS[T.i].sel);
-  if(el){var r=el.getBoundingClientRect(),pad=10;tFr.style.cssText='top:'+(r.top-pad)+'px;left:'+(r.left-pad)+'px;width:'+(r.width+pad*2)+'px;height:'+(r.height+pad*2)+'px';tFr.classList.add('on')}
-  T.raf=requestAnimationFrame(frameLoop);
-}
-function scrollToStep(i){
-  var el=$(STEPS[i].sel);if(!el)return;
-  var r=el.getBoundingClientRect(),navH=74,playerH=tEl.offsetHeight+30,avail=window.innerHeight-navH-playerH,want;
-  want=r.height<=avail?navH+(avail-r.height)/2:navH+12;
-  window.scrollTo({top:Math.max(0,window.scrollY+r.top-want),behavior:reduce?'auto':'smooth'});
-}
-function enter(i){
-  T.i=i;T.si=0;T.done=false;
-  if(STEPS[i].sel==='.sup-grid'){setMode('listen')}
-  scrollToStep(i);ui();
-}
-function say(){
-  var tok=++T.tok,sents=STEPS[T.i].sents;clearTimeout(T.timer);
-  if(T.si>=sents.length){
-    if(T.i<STEPS.length-1){T.timer=setTimeout(function(){if(tok!==T.tok)return;enter(T.i+1);say()},reduce?300:900)}
-    else{T.playing=false;T.done=true;ui();tLive.textContent='Voice tour finished.'}
-    return;
-  }
-  ui();
-  var line=sents[T.si].trim();
-  if(synth&&!T.muted){
-    var u=new SpeechSynthesisUtterance(line);if(voice){u.voice=voice;u.lang=voice.lang}else u.lang='en-US';u.rate=.97;u.pitch=1;
-    u.onend=function(){if(tok!==T.tok)return;T.si++;say()};
-    u.onerror=function(e){if(tok!==T.tok)return;if(e&&(e.error==='canceled'||e.error==='interrupted'))return;T.timer=setTimeout(function(){if(tok!==T.tok)return;T.si++;say()},line.length*60+400)};
-    T.timer=setTimeout(function(){if(tok!==T.tok)return;speechSynthesis.speak(u)},80);
-  }else{
-    T.timer=setTimeout(function(){if(tok!==T.tok)return;T.si++;say()},line.length*62+500);
-  }
-}
-function tourPlay(){if(T.done){enter(0)}T.playing=true;tLive.textContent='Playing: '+STEPS[T.i].t;say()}
-function tourPause(msg){T.playing=false;stopSpeech();ui();if(msg!==false)tLive.textContent='Tour paused.'}
-function jump(i){var was=T.playing||T.done;stopSpeech();enter(Math.max(0,Math.min(STEPS.length-1,i)));if(was||T.playing){T.playing=true;say()}}
-function openTour(trigger){
-  if(T.on)return;
-  T.on=true;T.trigger=trigger||null;document.body.classList.add('touring');
-  tEl.hidden=false;tTr.hidden=true;tTrBtn.setAttribute('aria-expanded','false');
-  enter(0);T.playing=true;tLive.textContent='Voice tour started. '+STEPS[0].t;
-  cancelAnimationFrame(T.raf);T.raf=requestAnimationFrame(frameLoop);
-  say();tPlay.focus({preventScroll:true});
-}
-function closeTour(){
-  if(!T.on)return;
-  stopSpeech();T.on=false;T.playing=false;cancelAnimationFrame(T.raf);
-  tFr.classList.remove('on');tEl.hidden=true;document.body.classList.remove('touring');tLive.textContent='Voice tour stopped.';
-  if(T.trigger&&document.contains(T.trigger))T.trigger.focus({preventScroll:true});
-}
-$$('[data-tour-start]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();var d=$('#drawer');if(d)d.classList.remove('open');openTour(b)})});
-tPlay.addEventListener('click',function(){T.playing?tourPause():tourPlay()});
-tPrev.addEventListener('click',function(){jump(T.i-1)});
-tNext.addEventListener('click',function(){jump(T.i+1)});
-tMute.addEventListener('click',function(){T.muted=!T.muted;if(T.playing){stopSpeech();say()}else ui()});
-$('#tClose').addEventListener('click',closeTour);
-tTrBtn.addEventListener('click',function(){tTr.hidden=!tTr.hidden;tTrBtn.setAttribute('aria-expanded',!tTr.hidden);if(!tTr.hidden)ui()});
-tList.addEventListener('click',function(e){var li=e.target.closest('li');if(li){T.playing=true;stopSpeech();enter(+li.dataset.k);say()}});
-document.addEventListener('keydown',function(e){
-  if(!T.on)return;
-  if(e.key==='Escape'){e.preventDefault();closeTour();return}
-  if(tEl.contains(document.activeElement)&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){e.preventDefault();jump(T.i+(e.key==='ArrowRight'?1:-1))}
-});
-/* never compete with the phone demo: pause narration when a demo link is used */
-$$('[data-demo]').forEach(function(a){a.addEventListener('click',function(){if(T.on&&T.playing)tourPause(false)})});
-document.addEventListener('visibilitychange',function(){if(document.hidden&&T.on&&T.playing)tourPause()});
-window.addEventListener('pagehide',function(){if(synth)speechSynthesis.cancel()});
 })();
 </script>
 </body>
