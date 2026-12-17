@@ -611,6 +611,30 @@ footer .wm{position:static;transform:none;width:100%;height:auto;opacity:1;filte
   .hl{min-width:6px}
   footer{padding-bottom:84px}
 }
+
+/* ======== Light hero, Rooman palette, no blue/purple backgrounds ======== */
+.sec-head{display:block}
+.hero{color:var(--body);background:radial-gradient(900px 520px at 80% 40%,rgba(244,148,38,.16),transparent 62%),#EFEFEF}
+.hero h1{color:var(--navy)}
+.hero .lede{color:var(--body)}
+.hero .note{color:var(--muted)}
+.hero .btn-ghost{color:var(--navy);border-color:var(--navy);background:transparent}
+.hero .btn-ghost:hover{background:var(--navy);color:#fff}
+.hero .grid-bg{background-image:radial-gradient(rgba(39,43,105,.16) 1px,transparent 1.2px)}
+.net line{stroke:rgba(39,43,105,.14)}
+.net circle{fill:var(--navy);opacity:.35}
+.net circle.p{fill:var(--orange)}
+.stage:before{border-color:rgba(39,43,105,.22)}
+.stage:after{border-color:rgba(244,148,38,.5)}
+.spectrum{opacity:.6}
+.spectrum i{background:linear-gradient(180deg,rgba(244,148,38,.95),rgba(39,43,105,.1))}
+.float{border:1px solid var(--line)}
+.proof span,.proof span:nth-child(1),.proof span:nth-child(2),.proof span:nth-child(3){background:var(--navy);color:#fff}
+.phone{background:linear-gradient(160deg,#3b3d42,#141517)}
+.screen{background:linear-gradient(180deg,#26282c,#17181a)}
+.price{background:radial-gradient(800px 500px at 20% 0%,rgba(244,148,38,.12),transparent 60%),linear-gradient(170deg,#26282c,#1A1C1E 80%)}
+.lcard{background:linear-gradient(160deg,#26282c,#1A1C1E)}
+.lang{background:#EFEFEF}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
@@ -661,7 +685,6 @@ footer .wm{position:static;transform:none;width:100%;height:auto;opacity:1;filte
   </svg>
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Rooman Voice · AI phone agent</span>
       <h1>An AI phone agent for <span class="accent">incoming calls</span> and <span class="nb">follow-ups.</span></h1>
       <p class="lede">Rooman Voice answers inbound calls, calls leads during hours the team sets, and automatically detects the caller’s language.</p>
       <div class="cta">
@@ -670,7 +693,7 @@ footer .wm{position:static;transform:none;width:100%;height:auto;opacity:1;filte
           Talk to the agent</a>
         <a class="btn btn-ghost" href="https://voice.rooman.com/signup">Start free</a>
               </div>
-      <p class="note"><span class="dot"></span>Pick an agent, enter your number, and the agent will ring your phone.</p>
+      <p class="note">Pick an agent, enter your number, and the agent will ring your phone.</p>
       <div class="proof" aria-label="Highlights">
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Answers inbound calls</span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Calls leads in your hours</span>
@@ -735,9 +758,7 @@ footer .wm{position:static;transform:none;width:100%;height:auto;opacity:1;filte
 <section class="sec" id="how">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="eyebrow">How it works</span>
       <h2>One admissions call, start to finish</h2>
-      <p>A caller asks about a weekend course. Here is what they hear, and what your team has waiting when the call ends.</p>
     </div>
 
     <div class="flow rv" id="flow" aria-label="Call steps">
@@ -815,9 +836,7 @@ footer .wm{position:static;transform:none;width:100%;height:auto;opacity:1;filte
 <section class="sec sup dark" id="control">
   <div class="wrap sup-grid">
     <div class="rv">
-      <span class="eyebrow">Live call control</span>
       <h2>Watch live. Step in when it matters.</h2>
-      <p class="lede" style="color:#b7bacb">Supervisors can see calls as they happen and choose how much to get involved.</p>
       <div class="modes" role="tablist" aria-label="Supervisor actions">
         <button class="tab" role="tab" id="tab-listen" data-m="listen" aria-selected="true" aria-controls="console">
           <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></span>
@@ -860,7 +879,6 @@ footer .wm{position:static;transform:none;width:100%;height:auto;opacity:1;filte
 <section class="sec lang on" id="languages">
   <div class="wrap lang-grid">
     <div class="rv">
-      <span class="eyebrow">Automatic language detection</span>
       <h2>The caller speaks. The agent follows.</h2>
       <p class="lede">Rooman Voice listens to the first words and detects the caller’s language on its own, then replies in that language.</p>
       <div class="ivr">
@@ -892,9 +910,7 @@ footer .wm{position:static;transform:none;width:100%;height:auto;opacity:1;filte
 <section class="sec" id="templates" style="padding-top:60px">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="eyebrow">Agent templates</span>
       <h2>Start from a template</h2>
-      <p>Four ready-made agents for the conversations teams handle most.</p>
     </div>
     <div class="tpl-grid">
       <article class="t t1 rv">
@@ -946,9 +962,7 @@ footer .wm{position:static;transform:none;width:100%;height:auto;opacity:1;filte
 <section class="sec price dark" id="pricing">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="eyebrow">Pricing</span>
       <h2>Your cost per minute follows your stack</h2>
-      <p style="color:#c1c4dc">Every call passes through three providers. The estimated cost per minute depends on which one you select for each.</p>
     </div>
 
     <div class="pipe rv" aria-label="Call pipeline: speech-to-text, language model, voice">
