@@ -877,6 +877,16 @@ footer.cfoot .wm{margin:18px 0 14px}
 }
 .stmt .big{max-width:1000px}
 .stmt{padding-bottom:clamp(20px,3vw,36px)}.parts{gap:6px 20px;justify-content:center}
+
+/* ======== Footer: same words and structure as the Rooman product footer ======== */
+.cf-in{background:#191D20}
+.cf-brand img{height:auto;width:clamp(170px,17vw,232px)}
+.cf-links{gap:clamp(24px,3.6vw,52px);align-items:center}
+footer.cfoot .cf-links a{font-weight:500;font-size:1.06rem;opacity:1;position:relative;padding:6px 0}
+footer.cfoot .cf-links a.cur{color:#F4B33A!important}
+footer.cfoot .cf-links a.cur:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:#F4B33A;border-radius:2px}
+footer.cfoot .cf-legal{margin:0;color:#a9acbd;font-size:.95rem}
+footer.cfoot .wm{margin:12px 0 18px}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
@@ -951,11 +961,11 @@ footer.cfoot .wm{margin:18px 0 14px}
 </main>
 <footer class="cfoot"><div class="cf-in">
 <div class="cf-top">
-<a class="cf-brand" href="#top" aria-label="Rooman Voice, back to top"><img src="assets/Rooman_Logo_Light_on_Dark_1048px.png" alt="Rooman Technologies" width="138" height="36"><span class="cf-bar" aria-hidden="true"></span><span class="cf-name">Voice</span></a>
-<nav class="cf-links" aria-label="Footer"><a href="#features">Features</a><a href="#languages">Languages</a><a href="#control">Control</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="https://voice.rooman.com/signup">Start free</a><a href="https://voice.rooman.com/login">Log in</a></nav>
+<a class="cf-brand" href="https://rooman.com" rel="noopener" aria-label="Rooman Technologies"><img src="assets/Rooman_Logo_Light_on_Dark_1048px.png" alt="Rooman Technologies" width="230" height="60"></a>
+<nav class="cf-links" aria-label="Rooman products"><a href="https://rooman.com" rel="noopener">Rooman</a><a href="https://rooman.com/build/aicxo" rel="noopener">AICXO</a><a href="https://rooman-ai-cso.pages.dev/" rel="noopener">AI CSO</a><a class="cur" href="https://crm.rooman.net/" rel="noopener" aria-current="page">CRM</a></nav>
 </div>
 <img class="wm" src="assets/Rooman_Wordmark_Watermark.svg" alt="" aria-hidden="true" width="1328" height="275">
-<div class="cf-bot"><span>© 2026 Rooman Technologies</span><span>An AI phone agent with the CRM built in. Made in India by Rooman Technologies.</span></div>
+<p class="cf-legal">© 2026 Rooman Technologies Limited · Bengaluru, India</p>
 </div></footer>
 <div class="mobile-demo" id="mobDemo"><a class="btn btn-primary" href="https://voice.rooman.com/#talk" data-demo>Talk to it now</a></div>
 <script>
