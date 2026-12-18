@@ -708,6 +708,44 @@ html,body{background:#EFEFEF}
 @media(max-width:1180px){.hp.p2,.hp.p7,.hp.p4{display:none}}
 @media(max-width:760px){.hpills{display:none}.stmt{padding:60px 0 20px}}
 @media(prefers-reduced-motion:reduce){.hp{animation:none}.stmt .w{opacity:1}}
+
+/* ======== Minimal: same content, less decoration ======== */
+.hero{padding:150px 0 90px}.hero:before{display:none}
+.stage:before,.stage:after{display:none}
+.phone{transform:none;box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
+.btn.ring-pulse:before,.btn.ring-pulse:after{display:none}
+.sec{padding:96px 0}
+/* light sections instead of dark panels */
+.sec.dark,.sup.dark,.price.dark{background:transparent;color:var(--body);border-radius:0;margin:0;box-shadow:none;border-top:1px solid var(--line)}
+.sup.dark:before,.sup.dark:after,.price.dark:before,.price.dark:after{display:none}
+.sup.dark h2,.price.dark h2{color:var(--navy)}
+.sup-grid{display:block}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+.modes .tab{background:none;border:0;border-top:2px solid var(--orange);border-radius:0;box-shadow:none;padding:20px 0 0;color:var(--body);display:block;text-align:left;cursor:default}
+.modes .tab .ic{display:none}.modes .tab .prog{display:none}
+.modes .tab b{color:var(--navy);font-size:1.2rem;display:block;margin-bottom:10px;font-weight:600}
+.modes .tab .d{opacity:1;color:var(--body);font-size:1rem;margin:0}
+.console{display:none}
+.price .total b{color:var(--navy)}.price .total span{color:var(--muted)}
+.parts{color:var(--body)}.parts b{color:var(--navy)}
+.pcol h3{color:var(--navy)}.pcol div{border-top:1px solid var(--line);color:var(--body)}.pcol b{color:var(--navy)}
+/* languages: plain greeting instead of dark card */
+.lcard{background:none;box-shadow:none;border:0;padding:0;min-height:0;overflow:visible}
+.lcard:before,.lcard:after,.lc-top,.det-wave{display:none}
+.bigg{color:var(--navy);margin-top:0;font-size:clamp(3rem,8vw,6rem)}.gname{color:var(--muted)}
+.lang-grid{align-items:center}
+/* templates: quiet cards */
+.tc{min-height:200px}
+/* closing + footer */
+.final{background:none;border:0;border-radius:0;padding:110px 0 90px;border-top:1px solid var(--line)}.final .wave{display:none}
+footer{background:none;color:var(--body);border-radius:0;margin:0;border-top:1px solid var(--line)}
+footer .wm{display:none}
+footer h4{color:var(--navy)}footer a{color:var(--body)}footer a:hover{color:var(--navy)}footer p{color:var(--body)}
+footer .legal{color:var(--muted);border-color:var(--line)}
+.foot{padding:56px 0 32px}
+@media(max-width:760px){.modes{grid-template-columns:1fr;gap:28px}.hero{padding:110px 0 60px}.sec{padding:72px 0}}
+.final,.final .wrap{background:none!important;border:0!important;box-shadow:none!important}.final{border-top:1px solid var(--line)!important}
+footer .foot h4{color:var(--navy)!important}footer .foot a{color:var(--body)!important}footer .foot a:hover{color:var(--navy)!important}footer .foot p{color:var(--body)!important}footer .legal span{color:var(--muted)!important}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
@@ -725,8 +763,8 @@ html,body{background:#EFEFEF}
 </div>
 <div class="drawer" id="drawer"><a href="#features">Features</a><a href="#languages">Languages</a><a href="#control">Control</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="https://voice.rooman.com/login">Log in</a><a href="https://voice.rooman.com/signup">Start free</a></div></header>
 <main id="top">
-<section class="hero on" id="hero"><div class="grid-bg" aria-hidden="true"></div><div class="spectrum" data-wave="96" aria-hidden="true"></div>
-<div class="hpills" aria-hidden="true"><span class="hp p1 red">Admissions counsellor</span><span class="hp p2 blue">Auto-detect</span><span class="hp p3 orange">Lead qualifier</span><span class="hp p4 green">Any language</span><span class="hp p5 peri">Follow-up</span><span class="hp p6 navy">Real estate</span><span class="hp p7 orange">Customer support</span></div><div class="wrap hero-grid"><div>
+<section class="hero on" id="hero">
+<div class="wrap hero-grid"><div>
 <h1><span class="h-bold">Your own</span> <span class="h-light">voice agent</span></h1>
 <p class="lede">A voice agent with built-in CRM. It calls your leads and answers your line in your preferred language, then writes down every word, score and next step for your team.</p>
 <div class="cta"><a class="btn btn-primary ring-pulse" href="https://voice.rooman.com/#talk" data-demo>Talk to it now</a><a class="btn btn-ghost" href="https://voice.rooman.com/signup">Start free →</a></div>
@@ -781,7 +819,7 @@ html,body{background:#EFEFEF}
 <div class="cta rv"><a class="btn btn-primary ring-pulse" href="https://voice.rooman.com/#talk" data-demo>Talk to it now</a><a class="btn btn-outline" href="https://voice.rooman.com/signup">Start free →</a></div></div></section>
 </main>
 <footer><div class="wrap"><div class="foot">
-<div><img src="assets/Rooman_Logo_Light_on_Dark_1048px.png" alt="Rooman Technologies" width="138" height="36"><p>An AI phone agent with the CRM built in. Made in India by Rooman Technologies.</p></div>
+<div><img src="assets/Rooman_Logo_Colour_1048px.png" alt="Rooman Technologies" width="138" height="36"><p>An AI phone agent with the CRM built in. Made in India by Rooman Technologies.</p></div>
 <div><h4>Voice Agent</h4><a href="#features">Features</a><a href="#languages">Languages</a><a href="#control">Control</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
 <div><h4>Start free</h4><a href="https://voice.rooman.com/signup">Start free</a><a href="https://voice.rooman.com/login">Log in</a></div></div>
 <img class="wm" src="assets/Rooman_Wordmark_Watermark.svg" alt="" aria-hidden="true" width="1328" height="275">
