@@ -1114,15 +1114,21 @@ footer.cfoot .cf-in{max-width:none!important;width:100%;margin:0!important;borde
 @media(prefers-reduced-motion:reduce){.ldoo .fl,.gwave .gw{animation:none}.ldoo .bb{transition:none}.ldoo .mk{transition:none}}
 
 /* ---- say hello mail box ---- */
-.hello{max-width:560px;margin:30px auto 0;text-align:left}
-.hello textarea,.hello input{width:100%;box-sizing:border-box;font:inherit;font-size:1rem;color:#1A1C1E;background:#F6F6F6;border:1px solid rgba(0,0,0,.12);border-radius:18px;padding:14px 18px;outline:0;resize:vertical}
-.hello textarea{min-height:96px}
+.hello{max-width:560px;margin:24px auto 0;text-align:left}
+.hello .hrow2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hello .hf{margin-bottom:10px}
+.hello label{display:block;font-size:.82rem;font-weight:600;color:#1A1C1E;margin:0 0 5px 6px}
+.hello label i{font-style:normal;font-weight:400;color:#6B6E73}
+.hello textarea,.hello input:not(.hp){width:100%;box-sizing:border-box;font:inherit;font-size:1rem;color:#1A1C1E;background:#F6F6F6;border:1px solid rgba(0,0,0,.12);border-radius:16px;padding:12px 16px;outline:0;resize:vertical}
+.hello textarea{min-height:92px}
 .hello textarea:focus,.hello input:focus{border-color:#F49426;box-shadow:0 0 0 3px rgba(244,148,38,.22)}
-.hello .hrow{display:flex;gap:10px;margin-top:10px}
-.hello .hrow input{flex:1;border-radius:999px}
-.hello .hrow .btn{white-space:nowrap}
-.hello .hnote{min-height:1.3em;margin:10px 4px 0;font-size:.88rem;color:#6B6E73;text-align:center}
-@media(max-width:560px){.hello .hrow{flex-direction:column}}
+.hello .bad{border-color:#C0392B!important;box-shadow:0 0 0 3px rgba(192,57,43,.14)!important}
+.hello .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.hello .hsend{display:flex;margin:4px auto 0;min-width:200px;justify-content:center}
+.hello .hsend[disabled]{opacity:.6;cursor:wait}
+.hello .hnote{min-height:1.3em;margin:10px 4px 0;font-size:.9rem;color:#6B6E73;text-align:center}
+.hello .hnote.ok{color:#1E7B3A}.hello .hnote.err{color:#C0392B}
+@media(max-width:560px){.hello .hrow2{grid-template-columns:1fr;gap:0}}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
@@ -1186,7 +1192,7 @@ footer.cfoot .cf-in{max-width:none!important;width:100%;margin:0!important;borde
 <div class="pp rv"><div class="pp-top"><div class="total"><b id="ptotal">~$0.0335</b><span class="sr" id="pnote">Cost per minute about $0.0335</span></div><div class="parts"><span class="c-stt">Speech-to-text <b id="pp-stt">$0.0077</b></span><span class="c-llm">Language model <b id="pp-llm">$0.0002</b></span><span class="c-tts">Voice <b id="pp-tts">$0.0256</b></span></div></div><div class="pbar" aria-hidden="true"><i class="b-stt" id="bar-stt"></i><i class="b-llm" id="bar-llm"></i><i class="b-tts" id="bar-tts"></i></div><div class="prow" role="group" aria-label="Speech-to-text"><div class="plab">Speech-to-text</div><div class="popts"><button type="button" class="po" data-c="stt" data-p="0.0077" aria-pressed="true"><span>Deepgram</span><b>$0.0077/min</b></button><button type="button" class="po" data-c="stt" data-p="0.0065" aria-pressed="false"><span>ElevenLabs STT</span><b>$0.0065/min</b></button><button type="button" class="po" data-c="stt" data-p="0.0060" aria-pressed="false"><span>OpenAI Whisper</span><b>$0.0060/min</b></button><button type="button" class="po" data-c="stt" data-p="0.0100" aria-pressed="false"><span>AWS Transcribe</span><b>$0.0100/min</b></button></div></div><div class="prow" role="group" aria-label="Language model"><div class="plab">Language model</div><div class="popts"><button type="button" class="po" data-c="llm" data-p="0.0002" aria-pressed="true"><span>GPT-4o mini</span><b>$0.0002/min</b></button><button type="button" class="po" data-c="llm" data-p="0.0035" aria-pressed="false"><span>GPT-4o</span><b>$0.0035/min</b></button><button type="button" class="po" data-c="llm" data-p="0.0013" aria-pressed="false"><span>Claude 3.5 Haiku</span><b>$0.0013/min</b></button><button type="button" class="po" data-c="llm" data-p="0.0001" aria-pressed="false"><span>Gemini 2.0 Flash</span><b>$0.0001/min</b></button></div></div><div class="prow" role="group" aria-label="Voice"><div class="plab">Voice</div><div class="popts"><button type="button" class="po" data-c="tts" data-p="0.0600" aria-pressed="false"><span>ElevenLabs</span><b>$0.0600/min</b></button><button type="button" class="po" data-c="tts" data-p="0.0256" aria-pressed="true"><span>Sarvam AI</span><b>$0.0256/min</b></button><button type="button" class="po" data-c="tts" data-p="0.0113" aria-pressed="false"><span>OpenAI TTS</span><b>$0.0113/min</b></button><button type="button" class="po" data-c="tts" data-p="0.0120" aria-pressed="false"><span>AWS Polly</span><b>$0.0120/min</b></button></div></div></div></div></section>
 <section class="sec" id="faq" data-v="faq"><div class="wrap"><div class="faqgrid"><div class="faqhead rv"><i class="q q1" aria-hidden="true">?</i><i class="q q2" aria-hidden="true">?</i><i class="q q3" aria-hidden="true">?</i><h2>Frequent. Questions.</h2></div><div class="faq rv"><details><summary>Will it sound like a robot?</summary><p>No. Pick a voice from ElevenLabs, Sarvam, OpenAI, Azure, Google or Amazon Polly, or clone your own in Voice Lab.</p></details><details><summary>Can I set my own price per minute?</summary><p>Yes. A minute costs what the providers you pick cost: go budget or premium on listening, thinking and speaking, and the pricing section shows the price as you choose.</p></details><details><summary>Can I choose which AI providers my agent uses?</summary><p>Yes, for every agent. Already have OpenAI, Deepgram, ElevenLabs or other accounts? Add your keys in Company Settings.</p></details><details><summary>Which languages does it speak?</summary><p>English, Arabic, Hindi, Spanish, French, German, Portuguese, Italian, Russian, Japanese, Mandarin and Korean. Set one per agent, or let it auto-detect.</p></details><details><summary>How is a minute counted?</summary><p>Per started minute: a 61-second call counts as two. Calls nobody answers are logged as no-answer.</p></details><details><summary>What happens when a caller asks for a real person?</summary><p>It warm-transfers to your team in priority order. If nobody is free, it offers the caller a callback.</p></details><details><summary>Can I use my own phone numbers?</summary><p>Yes. Connect your Vobiz, Exotel or Twilio trunk, or start on a number we lease you for 15 days.</p></details><details><summary>How do you keep us on the right side of calling rules?</summary><p>Calls go out only in the hours you set, and numbers on the Do-Not-Call list are never dialled.</p></details><details><summary>Is our data separate from everyone else’s?</summary><p>Yes. Every company is isolated, credentials are encrypted, and roles decide who sees what.</p></details><details><summary>Does it work with our CRM?</summary><p>It is one: leads, pipeline, tasks and reports are built in. It also syncs with Zoho CRM and has webhooks and a REST API.</p></details></div></div></div></section>
 <section class="final sec" data-v="home"><div class="wrap"><div class="wave" id="finalWave" data-wave="52" aria-hidden="true"></div><h2 class="rv">Say hello.</h2><p class="lede rv">Or talk to it now: it rings your phone</p>
-<div class="cta rv"><a class="btn btn-primary ring-pulse" href="https://voice.rooman.com/#talk" data-demo>Talk to it now</a><a class="btn btn-outline" href="https://voice.rooman.com/signup">Start free →</a></div><form class="hello" id="helloForm" novalidate><label class="sr" for="hmsg">Your message to Rooman</label><textarea id="hmsg" rows="3" placeholder="Write us a message…" required></textarea><div class="hrow"><input id="hmail" type="email" placeholder="Your email (optional)" autocomplete="email"><button class="btn btn-primary" type="submit">Send</button></div><p class="hnote" id="hnote" role="status"></p></form></div></section>
+<div class="cta rv"><a class="btn btn-primary ring-pulse" href="https://voice.rooman.com/#talk" data-demo>Talk to it now</a><a class="btn btn-outline" href="https://voice.rooman.com/signup">Start free →</a></div><form class="hello" id="helloForm" novalidate><div class="hrow2"><div class="hf"><label for="hname">Name <i>(optional)</i></label><input id="hname" name="name" type="text" autocomplete="name" maxlength="100"></div><div class="hf"><label for="hmail">Email <i>(optional)</i></label><input id="hmail" name="email" type="email" autocomplete="email" maxlength="120"></div></div><div class="hf"><label for="hmsg">Message</label><textarea id="hmsg" name="message" rows="3" maxlength="3000" placeholder="Write us a message…" required></textarea></div><input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn btn-primary hsend" type="submit">Send Message</button><p class="hnote" id="hnote" role="status" aria-live="polite"></p></form></div></section>
 </main>
 <footer class="cfoot"><div class="cf-in">
 <div class="cf-top">
@@ -1285,5 +1291,25 @@ fpin();ptotal();
 })();
 })();
 (function(){var s=document.getElementById("languages");if(!s)return;var d=s.querySelectorAll(".ldoo");function go(){d.forEach(function(x){x.classList.add("in")})}if(!("IntersectionObserver"in window)){go();return}var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){go();o.disconnect()}},{threshold:.25});o.observe(s)})();
-(function(){var f=document.getElementById("helloForm");if(!f)return;var t=document.getElementById("hmsg"),e=document.getElementById("hmail"),n=document.getElementById("hnote");f.addEventListener("submit",function(ev){ev.preventDefault();var m=t.value.trim();if(!m){n.textContent="Please write a message first.";t.focus();return}var b=m+(e.value.trim()?"\n\nReply to: "+e.value.trim():"");location.href="mailto:corporate@rooman.com?subject="+encodeURIComponent("Hello from Rooman Voice")+"&body="+encodeURIComponent(b);n.textContent="Opening your email app to send this to corporate@rooman.com…"})})();
+(function(){
+/* Delivery: FormSubmit (no key in the page). The first ever submission sends an activation email to corporate@rooman.com that must be confirmed once. */
+var ENDPOINT="https://formsubmit.co/ajax/corporate@rooman.com";
+var f=document.getElementById("helloForm");if(!f)return;
+var nm=f.elements.name,em=f.elements.email,ms=f.elements.message,hp=f.elements._honey,btn=f.querySelector(".hsend"),n=document.getElementById("hnote");
+function say(t,c){n.textContent=t;n.className="hnote "+(c||"")}
+[nm,em,ms].forEach(function(x){x.addEventListener("input",function(){x.classList.remove("bad")})});
+f.addEventListener("submit",function(ev){ev.preventDefault();
+ var m=ms.value.trim(),e=em.value.trim(),bad=false;
+ if(!m){ms.classList.add("bad");bad=true;say("Please write a message.","err");ms.focus()}
+ else if(e&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e)){em.classList.add("bad");bad=true;say("Please enter a valid email address, or leave it empty.","err");em.focus()}
+ if(bad)return;
+ if(hp.value){say("Thank you! Your message has been sent.","ok");f.reset();return}
+ btn.disabled=true;say("Sending…");
+ var body={name:nm.value.trim()||"(not given)",email:e||"(not given)",message:m,_subject:"Hello from Rooman Voice landing page",_template:"table",_captcha:"false"};
+ if(e)body._replyto=e;
+ fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(body)})
+ .then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d}})})
+ .then(function(x){if(x.ok&&String(x.d.success)!=="false"){say("Thank you! Your message has been sent to our team.","ok");f.reset()}else{throw new Error("fail")}})
+ .catch(function(){say("Sorry, we could not send your message. Please try again, or email corporate@rooman.com directly.","err")})
+ .then(function(){btn.disabled=false})})})();
 </script></body></html>
