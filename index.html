@@ -1058,6 +1058,8 @@ footer.cfoot .wm{margin:12px 0 18px}
 @keyframes orbp{50%{transform:scale(1.25);opacity:.75}}
 @keyframes orbr{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.65);opacity:0}}
 @media(prefers-reduced-motion:reduce){.orb,.orb .core,.ring{animation:none}}
+/* control + templates: one screen each */
+main #control,main #templates{min-height:100vh;min-height:100svh;display:grid;align-content:center;padding-top:clamp(96px,9vw,116px)!important;padding-bottom:clamp(40px,5vw,64px)!important;box-sizing:border-box}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
