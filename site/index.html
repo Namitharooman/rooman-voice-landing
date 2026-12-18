@@ -799,26 +799,6 @@ footer.cfoot{width:100%!important;max-width:none!important;margin:0 auto!importa
 footer.cfoot .wm{margin:30px 0 20px}
 
 /* ======== Languages visual + Control polish ======== */
-#languages .lang-grid{grid-template-columns:1fr 1fr;justify-items:stretch;text-align:left;gap:56px;align-items:center}
-#languages h2{text-align:left;margin-left:0}
-#languages .lede{margin-left:0;margin-right:0}
-.lviz{position:relative;min-height:380px;display:flex;flex-direction:column;align-items:stretch;justify-content:center;padding:18px 8px;width:100%}
-.lv-bg{position:absolute;inset:-10px;pointer-events:none;
- background:radial-gradient(circle at 50% 52%,transparent 0 70px,rgba(26,28,30,.06) 71px 72px,transparent 73px 138px,rgba(26,28,30,.05) 139px 140px,transparent 141px 206px,rgba(26,28,30,.04) 207px 208px,transparent 209px),
- radial-gradient(rgba(26,28,30,.12) 1px,transparent 1.3px) 0 0/22px 22px;
- -webkit-mask-image:radial-gradient(circle at 50% 50%,#000 0,transparent 68%);mask-image:radial-gradient(circle at 50% 50%,#000 0,transparent 68%);opacity:.8}
-.lv-label{position:relative;display:flex;align-items:center;gap:10px;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
-.lv-dot{width:8px;height:8px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 0 rgba(244,148,38,.5);animation:lvping 2.2s ease-out infinite}
-@keyframes lvping{70%{box-shadow:0 0 0 9px rgba(244,148,38,0)}100%{box-shadow:0 0 0 0 rgba(244,148,38,0)}}
-.lwave{position:relative;display:flex;align-items:center;gap:4px;height:54px;margin:14px 0 4px}
-.lwave i{flex:1;max-width:4px;min-width:2px;border-radius:3px;height:calc(var(--h)*1%);background:var(--orange);opacity:.75;transform-origin:center;animation:lwv 1.7s ease-in-out infinite;animation-delay:var(--d)}
-@keyframes lwv{50%{transform:scaleY(.38);opacity:.45}}
-.lwords{position:relative;height:250px}
-.lw{position:absolute;font-weight:700;letter-spacing:-.02em;line-height:1.1;color:var(--ink);opacity:.2;transform:scale(.94);transition:opacity 1s ease,transform 1s ease;white-space:nowrap}
-.lw.on{opacity:1;transform:scale(1.06)}
-.lw.w1{left:2%;top:4%;font-size:4.6rem}.lw.w2{right:2%;top:20%;font-size:3.3rem}.lw.w3{left:8%;top:46%;font-size:2.7rem}
-.lw.w4{right:8%;top:66%;font-size:1.8rem}.lw.w5{left:44%;top:0;font-size:1.5rem}.lw.w6{left:48%;top:48%;font-size:2rem}
-.lv-name{position:relative;font-size:.9rem;color:var(--muted);min-height:1.4em}.lv-name span{transition:opacity .35s}
 .sup .modes{gap:44px;margin-top:36px}
 .sup .modes .tab{position:relative;border:0;padding:30px 6px 0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;transition:transform .35s ease;cursor:default}
 .sup .modes .tab:before{content:"";position:absolute;top:0;left:0;right:0;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--orange) 0,rgba(244,148,38,.55) 55%,rgba(244,148,38,.08) 100%);transition:height .3s,background .3s}
@@ -842,14 +822,11 @@ footer.cfoot .wm{margin:30px 0 20px}
 .vd{animation:vdash 1.4s linear infinite}@keyframes vdash{to{stroke-dashoffset:-14}}
 .vw{transition:stroke-opacity .3s}.tab:hover .vw{stroke-opacity:.7}
 .vr{transform-origin:202px 36px;animation:vring 2.2s ease-out infinite}@keyframes vring{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.7);opacity:0}}
-.lwords{height:270px}
-.lw.w1{left:0;top:0}.lw.w5{left:54%;top:2%}.lw.w2{right:0;top:22%}.lw.w3{left:4%;top:50%}.lw.w6{left:54%;top:48%}.lw.w4{right:2%;top:76%}
 .sup .modes .tab .viz .v-arrow{width:28px;height:15px;flex:none}
 .v-type{font-size:.72rem;padding:8px 12px;min-width:0}
 .sup .modes .tab .viz{gap:8px;max-width:300px}
-@media(max-width:860px){#languages .lang-grid{grid-template-columns:1fr;text-align:center;gap:20px}#languages h2{text-align:center;margin-left:auto}#languages .lede{margin-left:auto;margin-right:auto}.lviz{min-height:330px}.lw.w1{font-size:3.4rem}.lw.w2{font-size:2.4rem}.lw.w3{font-size:2rem}.lw.w6{font-size:1.6rem}.lwords{height:220px}}
 @media(max-width:760px){.sup .modes{gap:34px}}
-@media(prefers-reduced-motion:reduce){.lwave i,.lv-dot,.vd,.vr,.caret{animation:none!important}.lw{transition:none}}
+@media(prefers-reduced-motion:reduce){.vd,.vr,.caret{animation:none!important}}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
@@ -892,7 +869,11 @@ footer.cfoot .wm{margin:30px 0 20px}
 <section class="strip" id="features" aria-label="Features"><div class="wrap"><h2 class="rv" style="margin-bottom:36px">Features.</h2><div class="fcards"><article class="fcard"><span class="fn">01</span><h3>An agent that handles calls.</h3><p>Set up a campaign and let the agent make the calls for you. It dials only within the hours you set, retries when nobody picks up, and keeps a cap on concurrent calls.</p></article><article class="fcard"><span class="fn">02</span><h3>An agent that knows.</h3><p>Give it your brochures, docs and website, and it knows them — answering from them mid-call. Anything outside your material gets a polite steer back, and the call closes if someone keeps pulling it off course.</p></article><article class="fcard"><span class="fn">03</span><h3>An agent that listens.</h3><p>When a human counsellor barges into a live call, the agent steps back and listens — following the whole conversation between your counsellor and the caller.</p></article><article class="fcard"><span class="fn">04</span><h3>An agent that learns.</h3><p>It learns from those human-to-human conversations: the questions callers ask, how your counsellors answer them, and the approach that works — and brings it into its own calls.</p></article><article class="fcard"><span class="fn">05</span><h3>An agent that adapts.</h3><p>Every past conversation feeds back in. The agent learns from all of them and gradually improves itself, so the more calls it makes, the better its answers get.</p></article><article class="fcard"><span class="fn">06</span><h3>An agent that scores.</h3><p>Every call ends with a 0–100 lead score, plus the caller’s intent, a follow-up date, any friend they referred and a quality grade for the call — with the recording and full transcript attached.</p></article><article class="fcard"><span class="fn">07</span><h3>An agent that follows up.</h3><p>When the call ends, it does what was promised: rings the caller back at the time they asked for, sends the brochure on WhatsApp or email, and alerts your team when a lead is ready — so no lead goes cold.</p></article></div></div></section>
 <section class="sec lang on" id="languages"><div class="wrap lang-grid">
 <div class="rv"><h2>Speaks like a human. In their own language.</h2><p class="lede">Thirteen languages, from English, Arabic and Hindi to Spanish, Japanese and Mandarin, with auto-detect.</p></div>
-<div class="lviz rv" style="--rd:.15s" aria-label="Automatic language detection"><div class="lv-bg" aria-hidden="true"></div><div class="lv-label"><span class="lv-dot"></span>Automatic language detection</div><div class="lwave" aria-hidden="true"></div><div class="lwords" id="lwords"><span class="lw w1 on" lang="hi" data-n="Hindi">नमस्ते</span><span class="lw w2" lang="ar" data-n="Arabic">مرحبا</span><span class="lw w3" lang="ja" data-n="Japanese">こんにちは</span><span class="lw w4" lang="en" data-n="English (US &amp; UK)">Hi there</span><span class="lw w5" lang="ru" data-n="Russian">Привет</span><span class="lw w6" lang="zh" data-n="Chinese (Mandarin)">你好</span></div><div class="lv-name"><span id="lname">Hindi</span></div></div></div></section>
+<div class="lcard rv" style="--rd:.15s" aria-label="Languages">
+<div class="lc-top"><span class="status"><span class="dot"></span>Auto-detect</span><span>Any language</span></div>
+<div class="det-wave"><div class="wave" id="langWave" data-wave="46" aria-hidden="true"></div><span class="scan" aria-hidden="true"></span></div>
+<div class="bigg" id="bigg" lang="en">Hi there</div>
+</div></div></section>
 <section class="sec sup dark" id="control"><div class="wrap sup-grid">
 <div class="rv"><h2>Listen in. Steer. Take over.</h2>
 <div class="modes" role="tablist" aria-label="Control">
@@ -972,10 +953,9 @@ function setMode(m,fromUser){clearT();con.dataset.mode=m;cur=order.indexOf(m);
 tabs.forEach(function(t){t.addEventListener('click',function(){auto=false;clearInterval(autoT);setMode(t.dataset.m,true)})});
 setMode('listen');var supSec=$('#control');
 if(!reduce)autoT=setInterval(function(){if(!auto||document.hidden||!supSec.classList.contains('on'))return;setMode(order[(cur+1)%3])},5200);else auto=false;
-var LW=$$("#lwords .lw"),lname=$("#lname"),lix=0,lt;
-$$(".lwave").forEach(function(el){var n=44,s="";for(var i=0;i<n;i++){var m=Math.sin(i/(n-1)*Math.PI);s+='<i style="--h:'+Math.round(18+m*70*(.5+Math.random()*.5))+';--d:'+(-(Math.random()*1.6)).toFixed(2)+'s"></i>'}el.innerHTML=s});
-function showL(i){lix=i;LW.forEach(function(w,k){w.classList.toggle("on",k===i)});lname.style.opacity=0;setTimeout(function(){lname.textContent=LW[i].dataset.n.replace("&amp;","&");lname.style.opacity=1},reduce?0:350)}
-showL(0);
-if(!reduce)lt=setInterval(function(){if(!document.hidden&&$("#languages").classList.contains("on"))showL((lix+1)%LW.length)},3000);
+var G=[["Hi there", "en", "ltr", "English (US & UK)"], ["مرحبا", "ar", "rtl", "Arabic"], ["नमस्ते", "hi", "ltr", "Hindi"], ["¡Hola!", "es", "ltr", "Spanish"], ["Bonjour", "fr", "ltr", "French"], ["Guten Tag", "de", "ltr", "German"], ["Olá", "pt", "ltr", "Portuguese"], ["Ciao", "it", "ltr", "Italian"], ["Привет", "ru", "ltr", "Russian"], ["こんにちは", "ja", "ltr", "Japanese"], ["你好", "zh", "ltr", "Chinese (Mandarin)"], ["안녕하세요", "ko", "ltr", "Korean"]],chipsEl=$$(".lchips .chip"),bigg=$("#bigg"),gi=0,lt;
+function showLang(i){gi=i;chipsEl.forEach(function(p,k){p.classList.toggle("on",k===i)});var g=G[i];bigg.textContent=g[0];bigg.lang=g[1];bigg.dir=g[2]}
+chipsEl.forEach(function(p){p.addEventListener("click",function(){clearInterval(lt);showLang(+p.dataset.i)})});
+if(!reduce)lt=setInterval(function(){if(!document.hidden&&$("#languages").classList.contains("on"))showLang((gi+1)%G.length)},2600);
 })();
 </script></body></html>
