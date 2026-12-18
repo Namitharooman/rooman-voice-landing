@@ -78,7 +78,7 @@ section{padding:72px 0}.hero{padding:64px 0 80px}.orb{position:relative;right:au
 </style></head><body>
 <header class="nav"><div class="wrap">
 <a href="#top"><img src="assets/Rooman_Logo_Colour_1048px.png" alt="Rooman Voice"></a>
-<nav class="links"><a href="#features">Features</a><a href="#languages">Languages</a><a href="#control">Control</a><a href="#templates">Templates</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+<nav class="links"><a href="#features">Features</a><a href="#languages">Languages</a><a href="#control">Control</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
 <div class="act"><a class="login" href="https://voice.rooman.com/login">Log in</a><a class="btn btn-g" href="https://voice.rooman.com/signup">Start free</a><a class="btn btn-o" data-demo href="https://voice.rooman.com/#talk">Talk to it now</a></div>
 </div></header>
 <main id="top">
@@ -91,7 +91,7 @@ section{padding:72px 0}.hero{padding:64px 0 80px}.orb{position:relative;right:au
 <section id="languages"><div class="wrap rv"><h2>Speaks like a human. <em>In their own language.</em></h2><p class="sub">Thirteen languages, from English, Arabic and Hindi to Spanish, Japanese and Mandarin, with auto-detect.</p><ul class="chips"><li>English</li><li>Arabic</li><li>Hindi</li><li>Spanish</li><li>French</li><li>German</li><li>Portuguese</li><li>Italian</li><li>Russian</li><li>Japanese</li><li>Mandarin</li><li>Korean</li><li>Auto-detect</li></ul></div></section>
 <section id="control"><div class="wrap rv"><h2>Listen in. Steer. <em>Take over.</em></h2>
 <div class="three"><div><h3>Hear both sides. Silently.</h3></div><div><h3>Type a line. It says it, in its own voice.</h3></div><div><h3>Unmute, and the call is yours.</h3></div></div></div></section>
-<section id="templates"><div class="wrap rv"><h2>Make your own agent. <em>Exactly as you need it.</em></h2><ul class="chips"><li>Admissions counsellor</li><li>Lead qualifier</li><li>Appointment booking</li><li>Real estate</li><li>Insurance advisor</li><li>HR screener</li><li>Customer support</li><li>Follow-up</li><li>Collections</li><li>Product demo</li><li>Subject expert</li></ul><p class="note">Pick a template, modify it to your needs, and start calling.</p></div></section>
+<section id="templates" data-spy="control"><div class="wrap rv"><h2>Make your own agent. <em>Exactly as you need it.</em></h2><ul class="chips"><li>Admissions counsellor</li><li>Lead qualifier</li><li>Appointment booking</li><li>Real estate</li><li>Insurance advisor</li><li>HR screener</li><li>Customer support</li><li>Follow-up</li><li>Collections</li><li>Product demo</li><li>Subject expert</li></ul><p class="note">Pick a template, modify it to your needs, and start calling.</p></div></section>
 <section id="pricing"><div class="wrap rv"><h2>Choose your own providers. <em>Choose your own price.</em></h2>
 <div class="total"><b>~$0.0335</b><span>per minute</span></div>
 <div class="parts"><span>Speech-to-text <b>$0.0077</b></span><span>Language model <b>$0.0002</b></span><span>Voice <b>$0.0256</b></span></div>
@@ -105,8 +105,8 @@ section{padding:72px 0}.hero{padding:64px 0 80px}.orb{position:relative;right:au
 if(location.hostname==="voice.rooman.com")document.querySelectorAll("[data-demo]").forEach(a=>a.href="/#talk");
 var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});
 document.querySelectorAll(".rv").forEach(function(n){io.observe(n)});
-var links=[].slice.call(document.querySelectorAll(".links a")),secs=links.map(function(a){return document.querySelector(a.getAttribute("href"))});
-function spy(){var y=window.scrollY+innerHeight*.35,cur=-1;secs.forEach(function(s,i){if(s&&s.offsetTop<=y&&y<s.offsetTop+s.offsetHeight)cur=i});
-links.forEach(function(a,i){a.classList.toggle("active",i===cur);if(i===cur)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current")})}
+var links=[].slice.call(document.querySelectorAll(".links a")),secs=[].slice.call(document.querySelectorAll("main section[id]"));
+function spy(){var y=window.scrollY+innerHeight*.35,cur="";secs.forEach(function(s){if(s.offsetTop<=y&&y<s.offsetTop+s.offsetHeight)cur=s.getAttribute("data-spy")||s.id});
+links.forEach(function(a){var on=a.getAttribute("href")==="#"+cur;a.classList.toggle("active",on);if(on)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current")})}
 addEventListener("scroll",spy,{passive:true});addEventListener("resize",spy);spy();
 </script></body></html>
