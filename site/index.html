@@ -827,6 +827,56 @@ footer.cfoot .wm{margin:30px 0 20px}
 .sup .modes .tab .viz{gap:8px;max-width:300px}
 @media(max-width:760px){.sup .modes{gap:34px}}
 @media(prefers-reduced-motion:reduce){.vd,.vr,.caret{animation:none!important}}
+
+/* ======== Spacing system + layout balance ======== */
+:root{--gx:clamp(20px,3vw,32px);--sec:clamp(44px,5.2vw,72px);--head:clamp(18px,2.2vw,28px)}
+/* one container width for nav, content and footer */
+.wrap{max-width:1240px;padding-left:var(--gx);padding-right:var(--gx)}
+.hero .wrap{padding-left:var(--gx);padding-right:var(--gx)}
+.nav .wrap{max-width:1240px}
+/* hero: full width, centred, phone pushed to the right edge */
+.hero{width:100%;margin:0;padding:clamp(96px,9vw,118px) 0 clamp(24px,3.5vw,44px)}
+.hero .hero-grid{grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4.9rem)}
+.hero .lede{max-width:34em;font-size:clamp(1rem,1.25vw,1.18rem)}
+.stage{min-height:0;justify-self:end;display:block}
+.phone{width:clamp(280px,24vw,340px)}
+.screen{min-height:0;height:clamp(520px,44vw,600px)}
+/* vertical rhythm: every section uses the same padding */
+.stmt{padding:clamp(32px,4vw,56px) 0 0}
+.strip{padding:clamp(28px,4vw,48px) 0 var(--sec)}
+.sec,.sup.dark,.price.dark{padding:var(--sec) 0}
+.final{padding:var(--sec) 0 calc(var(--sec) * .8)!important}
+.strip h2{margin-bottom:var(--head)!important}
+.sec-head{margin-bottom:var(--head)}
+.modes{margin-top:var(--head)}
+.sup .modes{margin-top:var(--head)}
+.tcar{padding-top:0}
+.tc{min-height:190px}
+.price .total{margin-top:0}.parts{margin:8px 0 var(--head)}
+.pcol div{padding:10px 0}
+.faq details{padding:17px 0}
+.final .cta{margin-top:18px}
+/* footer aligned to the same container */
+footer.cfoot{padding:8px var(--gx) 24px}
+.cf-in{padding:clamp(32px,4vw,48px) clamp(24px,4.5vw,60px) 28px}
+footer.cfoot .wm{margin:18px 0 14px}
+/* tablet: keep two columns where they fit */
+@media(max-width:1060px){.hero .hero-grid{grid-template-columns:minmax(0,1fr) auto}.phone{width:clamp(250px,32vw,300px)}.screen{height:clamp(480px,56vw,540px)}}
+@media(max-width:860px){
+ .hero .hero-grid{grid-template-columns:1fr;gap:28px}
+ .stage{justify-self:center}
+ .phone{width:min(300px,78vw)}.screen{height:500px}
+ .hero h1{font-size:clamp(2.3rem,8.4vw,3.4rem)}
+}
+@media(max-width:760px){
+ .fcards{gap:14px}.fcard{padding:22px 20px;gap:9px}
+ .sup .modes{gap:26px}.sup .modes .tab{padding-top:24px;gap:11px}.sup .modes .tab .viz{height:60px}
+ .tc{width:230px}
+ .cf-in{border-radius:28px}
+}
+.stmt .big{max-width:1000px}
+.stmt{padding-bottom:clamp(20px,3vw,36px)}.parts{gap:6px 20px;justify-content:center}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
