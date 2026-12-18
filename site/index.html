@@ -963,6 +963,29 @@ footer.cfoot .wm{margin:12px 0 18px}
 .fcards.one .fcard h3{font-size:clamp(1.6rem,2.8vw,2.3rem)!important;line-height:1.1;text-transform:none}
 .fcards.one .fcard p{font-size:clamp(1.05rem,1.5vw,1.25rem)!important;line-height:1.6}
 @media(max-width:860px){.fstage{grid-template-columns:1fr}.flist{display:none}.fdots{display:flex}.fstage .fcards.one{grid-column:1;min-height:340px}}
+
+/* ---- pinned scenes (like voice.rooman.com) ---- */
+.stmt{height:230vh;height:230svh;padding:0!important}
+.stmt .wrap{position:sticky;top:0;height:100vh;height:100svh;display:grid;align-items:center;padding-top:70px}
+.stmt .big{font-size:clamp(2rem,5vw,4rem);max-width:1060px;line-height:1.1}
+.stmt .w{transition:opacity .2s linear}
+.fpinned{height:calc(100svh + 7 * 62svh);padding:0!important;min-height:0!important;display:block!important}
+.fpin{position:sticky;top:0;height:100svh;display:grid;align-content:center;padding:84px 0 28px;box-sizing:border-box}
+.fh{text-align:left!important;font-size:clamp(2.3rem,6.4vw,5.6rem);line-height:1;letter-spacing:-.03em;font-weight:800;text-transform:none;margin:0 0 clamp(24px,5vh,56px)!important}
+.fh1{display:block;color:var(--ink)}
+.fh2{display:block;color:#8e9093;font-weight:300}
+.frow{display:flex;align-items:center;gap:clamp(24px,6vw,96px);min-height:clamp(180px,34vh,300px)}
+.fnum{flex:none;width:clamp(110px,18vw,240px);font-size:clamp(8rem,20vw,16rem);line-height:.9;font-weight:800;color:var(--orange);letter-spacing:-.04em;text-align:center}
+.ftxt{max-width:640px;font-size:clamp(1.15rem,2.1vw,1.7rem);line-height:1.5;color:#3d4043;font-weight:400}
+.sw{transition:opacity .23s ease,transform .23s ease,filter .23s ease}
+.sw.out{opacity:0;transform:translateY(.22em);filter:blur(8px)}
+.fbars{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:clamp(20px,5vh,56px)}
+.fbars button{height:16px;padding:0;border:0;background:transparent;cursor:pointer;position:relative}
+.fbars button:before{content:"";position:absolute;left:0;right:0;top:6px;height:3px;border-radius:3px;background:#cfd0d2}
+.fbars i{position:absolute;left:0;right:0;top:6px;height:3px;border-radius:3px;background:var(--orange);transform-origin:left;transform:scaleX(0);display:block}
+.fsr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:760px){.frow{flex-direction:column;align-items:flex-start;gap:10px}.fnum{width:auto;font-size:6.5rem;text-align:left}.fbars{gap:6px}}
+.fpin h2.fh{font-size:clamp(2.6rem,7vw,6rem)!important}.fpin .fh2{font-size:inherit!important}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
@@ -1001,7 +1024,7 @@ footer.cfoot .wm{margin:12px 0 18px}
 </div></div>
 </section>
 <section class="stmt" id="statement" data-v="home" aria-label="Your team stops dialling cold lists"><div class="wrap"><p class="big" id="big"><span class="w">Your</span> <span class="w">team</span> <span class="w">stops</span> <span class="w">dialling</span> <span class="w">cold</span> <span class="w">lists.</span> <span class="w">It</span> <span class="w">works</span> <span class="w">through</span> <span class="w">every</span> <span class="w">number</span> <span class="w">and</span> <span class="w">hands</span> <span class="w">over</span> <span class="w">only</span> <span class="w">the</span> <span class="w">leads</span> <span class="w">ready</span> <span class="w">to</span> <span class="w">talk.</span> </p></div></section>
-<section class="strip" id="features" data-v="features" aria-label="Features"><div class="wrap"><h2 class="rv" style="margin-bottom:36px">Features.</h2><div class="fcards"><article class="fcard"><span class="fn">01</span><h3>An agent that handles calls.</h3><p>Set up a campaign and let the agent make the calls for you. It dials only within the hours you set, retries when nobody picks up, and keeps a cap on concurrent calls.</p></article><article class="fcard"><span class="fn">02</span><h3>An agent that knows.</h3><p>Give it your brochures, docs and website, and it knows them — answering from them mid-call. Anything outside your material gets a polite steer back, and the call closes if someone keeps pulling it off course.</p></article><article class="fcard"><span class="fn">03</span><h3>An agent that listens.</h3><p>When a human counsellor barges into a live call, the agent steps back and listens — following the whole conversation between your counsellor and the caller.</p></article><article class="fcard"><span class="fn">04</span><h3>An agent that learns.</h3><p>It learns from those human-to-human conversations: the questions callers ask, how your counsellors answer them, and the approach that works — and brings it into its own calls.</p></article><article class="fcard"><span class="fn">05</span><h3>An agent that adapts.</h3><p>Every past conversation feeds back in. The agent learns from all of them and gradually improves itself, so the more calls it makes, the better its answers get.</p></article><article class="fcard"><span class="fn">06</span><h3>An agent that scores.</h3><p>Every call ends with a 0–100 lead score, plus the caller’s intent, a follow-up date, any friend they referred and a quality grade for the call — with the recording and full transcript attached.</p></article><article class="fcard"><span class="fn">07</span><h3>An agent that follows up.</h3><p>When the call ends, it does what was promised: rings the caller back at the time they asked for, sends the brochure on WhatsApp or email, and alerts your team when a lead is ready — so no lead goes cold.</p></article></div></div></section>
+<section class="strip fpinned" id="features" data-v="features" aria-label="Features"><div class="fpin"><div class="wrap"><h2 class="fh"><span class="fh1">Features.</span><span class="fh2 sw" id="fh2" aria-hidden="true">An agent that handles calls.</span></h2><div class="frow"><div class="fnum sw" id="fnum" aria-hidden="true">1</div><p class="ftxt sw" id="ftxt" aria-hidden="true">Set up a campaign and let the agent make the calls for you. It dials only within the hours you set, retries when nobody picks up, and keeps a cap on concurrent calls.</p></div><div class="fbars" id="fbars"><button type="button" aria-label="Feature 1"><i></i></button><button type="button" aria-label="Feature 2"><i></i></button><button type="button" aria-label="Feature 3"><i></i></button><button type="button" aria-label="Feature 4"><i></i></button><button type="button" aria-label="Feature 5"><i></i></button><button type="button" aria-label="Feature 6"><i></i></button><button type="button" aria-label="Feature 7"><i></i></button></div><div class="fsr"><article><h3>An agent that handles calls.</h3><p>Set up a campaign and let the agent make the calls for you. It dials only within the hours you set, retries when nobody picks up, and keeps a cap on concurrent calls.</p></article><article><h3>An agent that knows.</h3><p>Give it your brochures, docs and website, and it knows them — answering from them mid-call. Anything outside your material gets a polite steer back, and the call closes if someone keeps pulling it off course.</p></article><article><h3>An agent that listens.</h3><p>When a human counsellor barges into a live call, the agent steps back and listens — following the whole conversation between your counsellor and the caller.</p></article><article><h3>An agent that learns.</h3><p>It learns from those human-to-human conversations: the questions callers ask, how your counsellors answer them, and the approach that works — and brings it into its own calls.</p></article><article><h3>An agent that adapts.</h3><p>Every past conversation feeds back in. The agent learns from all of them and gradually improves itself, so the more calls it makes, the better its answers get.</p></article><article><h3>An agent that scores.</h3><p>Every call ends with a 0–100 lead score, plus the caller’s intent, a follow-up date, any friend they referred and a quality grade for the call — with the recording and full transcript attached.</p></article><article><h3>An agent that follows up.</h3><p>When the call ends, it does what was promised: rings the caller back at the time they asked for, sends the brochure on WhatsApp or email, and alerts your team when a lead is ready — so no lead goes cold.</p></article></div></div></div></section>
 <section class="sec lang on" id="languages" data-v="languages"><div class="wrap lang-grid">
 <div class="rv"><h2>Speaks like a human.<br>In their own language.</h2><p class="lede">Thirteen languages, from English, Arabic and Hindi to Spanish, Japanese and Mandarin, with auto-detect.</p></div>
 <div class="lcard rv" style="--rd:.15s" aria-label="Languages">
@@ -1065,7 +1088,7 @@ if('IntersectionObserver' in window&&!reduce){
  $$('section').forEach(function(s){so.observe(s)});
 }else{$$('.rv').forEach(function(el){el.classList.add('in')})}
 var bigEl=$("#big"),ws=bigEl?$$(".w",bigEl):[];
-function reveal(){if(!ws.length)return;if(reduce){ws.forEach(function(w){w.style.opacity=1});return}var r=bigEl.getBoundingClientRect(),p=(innerHeight*.85-r.top)/(innerHeight*.55+r.height*.4);p=Math.max(0,Math.min(1,p));var n=p*ws.length;ws.forEach(function(w,i){w.style.opacity=Math.max(.18,Math.min(1,n-i+1))})}
+function reveal(){if(!ws.length)return;if(reduce){ws.forEach(function(w){w.style.opacity=1});return}var sr0=$('#statement').getBoundingClientRect(),tt=sr0.height-innerHeight,p=tt>0?(-sr0.top/tt)*1.15:1;p=Math.max(0,Math.min(1,p));var n=p*ws.length;ws.forEach(function(w,i){w.style.opacity=Math.max(.18,Math.min(1,n-i+1))})}
 window.addEventListener("scroll",reveal,{passive:true});window.addEventListener("resize",reveal);reveal();
 var fc=$(".fcards");
 if(fc&&!reduce&&"IntersectionObserver" in window){fc.classList.add("seq");var cards=$$(".fcard",fc);
@@ -1095,24 +1118,24 @@ if(!reduce)lt=setInterval(function(){if(!document.hidden&&$("#languages").classL
 
 (function(){
 window.__route=function(){};
-// features: one card at a time
-var fcs=$('.fcards'),fcards=fcs?$$('.fcard',fcs):[],fi=0,ft,dots;
-if(fcs){fcs.classList.remove('seq');fcs.classList.add('one');var stg=document.createElement('div');stg.className='fstage';fcs.parentNode.insertBefore(stg,fcs);stg.appendChild(fcs);
- dots=document.createElement('div');dots.className='fdots';dots.setAttribute('role','tablist');
- fcards.forEach(function(c,i){c.classList.add('in');var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Feature '+(i+1));b.addEventListener('click',function(){fstart(i)});dots.appendChild(b)});
- stg.appendChild(dots);
- var lst=document.createElement('div');lst.className='flist';fcards.forEach(function(c,i){var b=document.createElement('button');b.type='button';b.innerHTML='<i>0'+(i+1)+'</i><span>'+c.querySelector('h3').textContent+'</span>';b.addEventListener('click',function(){fstart(i)});lst.appendChild(b)});stg.insertBefore(lst,fcs)}
-function fshow(i){fi=i;fcards.forEach(function(c,k){c.classList.toggle('cur',k===i)});$$('.flist button').forEach(function(b,k){if(k===i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')});if(dots)$$('button',dots).forEach(function(b,k){if(k===i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')})}
-var fsec=$('#features');function fvis(){var r=fsec.getBoundingClientRect();return r.top<innerHeight*.6&&r.bottom>innerHeight*.4}
-function fstart(i){fstop();fshow(i);var was=false;ft=setInterval(function(){var v=fvis();if(v&&!was){fshow(0)}else if(v&&!document.hidden){fshow((fi+1)%fcards.length)}was=v},4200)}
-function fstop(){clearInterval(ft)}
+// features: pinned scroll scene
+var FD=[["An agent that handles calls.", "Set up a campaign and let the agent make the calls for you. It dials only within the hours you set, retries when nobody picks up, and keeps a cap on concurrent calls."], ["An agent that knows.", "Give it your brochures, docs and website, and it knows them — answering from them mid-call. Anything outside your material gets a polite steer back, and the call closes if someone keeps pulling it off course."], ["An agent that listens.", "When a human counsellor barges into a live call, the agent steps back and listens — following the whole conversation between your counsellor and the caller."], ["An agent that learns.", "It learns from those human-to-human conversations: the questions callers ask, how your counsellors answer them, and the approach that works — and brings it into its own calls."], ["An agent that adapts.", "Every past conversation feeds back in. The agent learns from all of them and gradually improves itself, so the more calls it makes, the better its answers get."], ["An agent that scores.", "Every call ends with a 0–100 lead score, plus the caller’s intent, a follow-up date, any friend they referred and a quality grade for the call — with the recording and full transcript attached."], ["An agent that follows up.", "When the call ends, it does what was promised: rings the caller back at the time they asked for, sends the brochure on WhatsApp or email, and alerts your team when a lead is ready — so no lead goes cold."]],fsec=$('#features'),fh2=$('#fh2'),fnum=$('#fnum'),ftxt=$('#ftxt'),fb=$$('#fbars button'),fcur=-1,fto;
+function fset(i){if(i===fcur)return;var first=fcur<0;fcur=i;var els=[fh2,fnum,ftxt];
+ function put(){var j=fcur;fh2.textContent=FD[j][0];fnum.textContent=j+1;ftxt.textContent=FD[j][1]}
+ if(first||reduce){put();return}
+ els.forEach(function(e){e.classList.add('out')});clearTimeout(fto);
+ fto=setTimeout(function(){put();els.forEach(function(e){e.classList.remove('out')})},230)}
+function fpin(){var r=fsec.getBoundingClientRect(),total=fsec.offsetHeight-innerHeight;var p=total>0?Math.max(0,Math.min(.9999,-r.top/total)):0;var n=p*FD.length,i=Math.floor(n);fset(i);
+ fb.forEach(function(b,k){b.firstChild.style.transform='scaleX('+(k<i?1:k===i?(n-i):0)+')'})}
+fb.forEach(function(b,k){b.addEventListener('click',function(){var total=fsec.offsetHeight-innerHeight;window.scrollTo({top:fsec.offsetTop+total*((k+.5)/FD.length),behavior:reduce?'auto':'smooth'})})});
+window.addEventListener('scroll',fpin,{passive:true});window.addEventListener('resize',fpin);
 // pricing picker
 var pr={stt:0,llm:0,tts:0};
 function ptotal(){var t=0,v={};['stt','llm','tts'].forEach(function(c){var b=$('.po[data-c="'+c+'"][aria-pressed="true"]');v[c]=b?parseFloat(b.dataset.p):0;t+=v[c];var el=$('#pp-'+c);if(el)el.textContent='$'+v[c].toFixed(4)});
  ['stt','llm','tts'].forEach(function(c){$('#bar-'+c).style.flexGrow=Math.max(Math.round(v[c]*10000),6)});
  $('#ptotal').textContent='~$'+t.toFixed(4);$('#pnote').textContent='Cost per minute about $'+t.toFixed(4)}
 $$('.po').forEach(function(b){b.addEventListener('click',function(){$$('.po[data-c="'+b.dataset.c+'"]').forEach(function(o){o.setAttribute('aria-pressed',o===b)});ptotal()})});
-fstart(0);ptotal();
+fpin();ptotal();
 })();
 })();
 </script></body></html>
