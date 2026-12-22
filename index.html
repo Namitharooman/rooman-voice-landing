@@ -910,7 +910,7 @@ footer.cfoot .wm{margin:12px 0 18px}
 .faqhead{position:relative;min-height:340px;text-align:left}
 .faqhead h2{font-weight:800;text-transform:uppercase;line-height:.98;letter-spacing:-.01em;font-size:clamp(2.2rem,4.4vw,3.6rem);position:relative;z-index:1}
 .faqhead .q{position:absolute;font-style:normal;font-weight:800;color:#dcdcdc;z-index:0;line-height:1}
-.q1{font-size:6rem;left:-46px;top:-18px}.q2{font-size:5rem;left:58%;top:110px}.q3{font-size:5.4rem;left:18%;top:210px}
+.q1{font-size:6rem;left:-46px;top:-18px}.q2{font-size:5rem;left:68%;top:230px}.q3{font-size:5.4rem;left:20%;top:290px}
 .faq{max-width:none}
 .faq details,.faq details:last-child{border:1px solid #e3e3e3;background:#fff;border-radius:999px;padding:0;margin-bottom:12px;transition:border-radius .25s,box-shadow .25s}
 .faq details[open]{border-radius:28px;box-shadow:0 10px 30px -18px rgba(0,0,0,.3)}
@@ -1093,6 +1093,185 @@ footer.cfoot .cf-in{max-width:none!important;width:100%;margin:0!important;borde
 .stmt .big{position:relative;z-index:1}
 @media(max-width:900px){.dd{width:60px;opacity:.55}.dd.d1{top:12%}.dd.d3{top:12%}.dd.d2,.dd.d4{bottom:7%}}
 @media(max-width:520px){.dd{width:46px}}
+
+/* ---- languages doodles ---- */
+#languages{position:relative}
+#languages>.wrap{position:relative;z-index:1}
+.ldoo{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:hidden}
+.ldoo.mb{display:none}
+.ldoo .bb{opacity:0;transition:opacity .9s ease;transition-delay:var(--d)}
+.ldoo .fl{animation:ldfloat var(--f,4s) ease-in-out infinite;animation-delay:var(--d)}
+.ldoo text{font-family:'Mona Sans',system-ui,sans-serif;font-weight:600}
+.ldoo .dl{stroke-dasharray:.1 7;stroke-width:2.2;opacity:.85}
+.ldoo .mk{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.2s ease .9s}
+.ldoo.in .bb{opacity:1}
+.ldoo.in .mk{stroke-dashoffset:0}
+@keyframes ldfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.gwave{display:block;width:min(240px,60%);height:28px;margin:12px auto 0;overflow:hidden}
+.gwave .gw{animation:gwmove 4s linear infinite}
+@keyframes gwmove{to{transform:translateX(-172px)}}
+@media(max-width:900px){.ldoo.dk{display:none}.ldoo.mb{display:block}}
+@media(prefers-reduced-motion:reduce){.ldoo .fl,.gwave .gw{animation:none}.ldoo .bb{transition:none}.ldoo .mk{transition:none}}
+
+/* ---- say hello mail box ---- */
+.hello{max-width:560px;margin:24px auto 0;text-align:left}
+.hello .hrow2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hello .hf{margin-bottom:10px}
+.hello label{display:block;font-size:.82rem;font-weight:600;color:#1A1C1E;margin:0 0 5px 6px}
+.hello label i{font-style:normal;font-weight:400;color:#6B6E73}
+.hello textarea,.hello input:not(.hp){width:100%;box-sizing:border-box;font:inherit;font-size:1rem;color:#1A1C1E;background:#F6F6F6;border:1px solid rgba(0,0,0,.12);border-radius:16px;padding:12px 16px;outline:0;resize:vertical}
+.hello textarea{min-height:92px}
+.hello textarea:focus,.hello input:focus{border-color:#F49426;box-shadow:0 0 0 3px rgba(244,148,38,.22)}
+.hello .bad{border-color:#C0392B!important;box-shadow:0 0 0 3px rgba(192,57,43,.14)!important}
+.hello .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.hello .hsend{display:flex;margin:4px auto 0;min-width:200px;justify-content:center}
+.hello .hsend[disabled]{opacity:.6;cursor:wait}
+.hello .hnote{min-height:1.3em;margin:10px 4px 0;font-size:.9rem;color:#6B6E73;text-align:center}
+.hello .hnote.ok{color:#1E7B3A}.hello .hnote.err{color:#C0392B}
+@media(max-width:560px){.hello .hrow2{grid-template-columns:1fr;gap:0}}
+
+/* ===== AI CSO / rooman.com theme ===== */
+:root{--ink:#1A1C1E;--body:#444748;--page:#FAFAFA;--line:#E4E4E4;--cream:#FBF8E9;--yellow:#F9D460;--green:#7DCA86;--r-panel:clamp(1.75rem,1rem + 2vw,2.5rem);--gutter:clamp(1rem,.4rem + 2.4vw,2rem)}
+html,body{background:#FAFAFA!important;color:#444748}
+.lang{background:#FAFAFA!important}
+/* display type: uppercase, bold line then light line, condensed width */
+h1,h2,.fpin h2.fh,.faqhead h2{font-weight:800;text-transform:uppercase;letter-spacing:-.02em;font-stretch:89%;line-height:1;color:var(--ink)}
+.ha,.hb{display:inline}
+h2 .ha{font-weight:800}h2 .hb{font-weight:300}
+.lang h2 .ha,.lang h2 .hb,.price h2 .ha,.price h2 .hb,.faqhead h2 .ha,.faqhead h2 .hb,#pricing h2 .ha,#pricing h2 .hb{display:block}
+.fh1{font-weight:800!important}.fh2{font-weight:300!important;color:var(--ink)!important}
+.btn,.nav nav a,.nav .login{font-stretch:89%}
+/* hero */
+.hero{position:relative;overflow:hidden;background:#EFEFEF url(assets/hero-waves.webp) center/cover no-repeat!important;min-height:min(100svh,60rem);padding-top:clamp(96px,9vw,130px)!important;padding-bottom:calc(clamp(24px,3.5vw,44px) + var(--r-panel))!important;display:grid;align-content:center}
+.hero .wrap{position:relative;z-index:2}
+.hero h1 .h-bold{font-weight:300!important;color:var(--ink)!important}
+.hero h1 .h-light{font-weight:800!important;color:var(--ink)!important}
+.hero h1 .hl{background:linear-gradient(transparent 64%,var(--yellow) 64%,var(--yellow) 94%,transparent 94%);padding:0 .05em}
+.hero .lede{color:var(--body)}
+.hpills{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hpl{position:absolute;display:inline-flex;align-items:center;min-height:2.5rem;padding:0 .875rem;border-radius:999px;background:var(--bg);color:var(--fg);font-weight:600;font-stretch:89%;font-size:.9375rem;text-transform:uppercase;white-space:nowrap;opacity:0;animation:hpop .7s cubic-bezier(.22,1,.36,1) calc(var(--i)*70ms + .5s) both,hpfloat 6s ease-in-out calc(var(--i)*70ms + 1.4s) infinite}
+.hpl.q1{left:5%;top:20%}.hpl.q2{left:42%;top:13%}.hpl.q3{left:4%;top:86%}
+.hpl.q4{right:4%;top:15%}.hpl.q5{left:41%;top:88%}.hpl.q6{right:3%;top:46%}
+@keyframes hpop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+@keyframes hpfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@media(max-width:760px){.hpl.q2,.hpl.q5,.hpl.q6{display:none}.hpl.q1{left:5%;top:11%}.hpl.q4{right:5%;top:10%}.hpl.q3{left:6%;top:94%}}
+/* nav: flat bar, centred uppercase links, orange underline, orange button */
+.nav{top:0!important;padding:0!important}
+.nav .wrap{display:grid!important;grid-template-columns:1fr auto 1fr;align-items:center;gap:0!important;width:100%;max-width:none!important;height:56px!important;padding:0 var(--gutter)!important;border-radius:0!important;border:0!important;background:rgba(250,250,250,.96)!important;box-shadow:0 1px 0 #E4E4E4,0 10px 24px -18px rgba(26,28,30,.3)!important;backdrop-filter:blur(12px)!important}
+.nav .logo{justify-self:start}
+.nav nav{margin:0!important;gap:2rem!important}
+.nav nav a,.nav.scrolled nav a{display:inline-flex;align-items:center;height:56px;font-size:.9375rem!important;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--ink)!important;opacity:1!important}
+.nav nav a:after{bottom:0!important;height:3px!important;background:#F49426!important}
+.nav nav a.active,.nav nav a.active:hover{background:none!important;color:var(--ink)!important;padding:0!important;margin:0!important;border-radius:0!important;box-shadow:none!important;font-weight:600!important}
+.nav nav a.active:after{display:block!important;width:100%!important}
+.nav .actions{justify-self:end;gap:1.25rem!important}
+.nav .login{font-size:.9375rem;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--ink)!important}
+.nav .btn-sm{min-height:2.5rem;padding:0 1.1rem}
+.ld-progress{position:absolute;left:0;top:0;height:3px;width:100%;background:#F49426;transform-origin:0 50%;transform:scaleX(var(--sp,0));z-index:2;pointer-events:none}
+@media(max-width:900px){.nav .wrap{grid-template-columns:1fr auto}.nav .burger,.nav.scrolled .burger{border:0;background:transparent;color:var(--ink)}}
+/* buttons */
+.btn{letter-spacing:.03em;text-transform:uppercase;font-weight:600;border-radius:999px}
+.btn-primary{background:#F49426!important;color:var(--ink)!important}
+.btn-primary:hover{background:var(--ink)!important;color:var(--cream)!important}
+.btn-outline{border:2px solid var(--ink);color:var(--ink);background:transparent}
+.btn-outline:hover{background:var(--ink);color:var(--cream)}
+/* statement: dark rounded panel, cream words, palette keywords */
+#statement{position:relative;z-index:3;background:var(--ink)!important;border-radius:var(--r-panel);margin-top:calc(var(--r-panel) * -1)}
+#statement .big,#statement .big .w{color:var(--cream)}
+#statement .big .w.c-red{color:var(--yellow)}#statement .big .w.c-yel{color:#F49426}#statement .big .w.c-grn{color:var(--green)}
+#statement .big{font-stretch:89%;text-transform:uppercase;letter-spacing:-.02em;font-weight:700;line-height:1.02}
+#statement .dd[stroke="#1A1C1E"]{stroke:var(--cream)}
+/* features / pricing / cards */
+.pp{border:1px solid var(--line)}
+.po{background:#F4F6FA}
+/* say hello: yellow rounded panel like the AI CSO closing panel */
+.final .wrap{background:var(--yellow)!important;border:0!important;box-shadow:none!important;border-radius:var(--r-panel)!important}
+.final .lede,.final h2{color:var(--ink)}
+.final .btn-primary{background:var(--ink)!important;color:var(--cream)!important}
+.final .btn-primary:hover{background:#F49426!important;color:var(--ink)!important}
+.hello textarea,.hello input:not(.hp){background:#fff;border-color:rgba(26,28,30,.18)}
+.hello .hnote{color:var(--ink)}.hello .hnote.ok{color:#1B5E2C}
+@media(prefers-reduced-motion:reduce){.hpl{animation:none;opacity:1}}
+
+/* ===== features: AICSO styling, arrows ===== */
+.fctl{display:flex;align-items:center;gap:clamp(16px,2.4vw,32px);margin-top:clamp(20px,5vh,56px)}
+.fctl .fbars{flex:1;margin-top:0!important}
+.farr{display:flex;gap:10px;flex:none}
+.farrow{width:3rem;height:3rem;border-radius:50%;border:2px solid var(--ink);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0;transition:background-color .2s,color .2s,transform .2s}
+.farrow svg{width:1.3rem;height:1.3rem}
+.farrow:hover,.farrow:focus-visible{background:var(--ink);color:var(--cream)}
+.farrow:active{transform:scale(.94)}
+.scn{background:var(--yellow)!important;border:0!important;border-radius:1.875rem!important;box-shadow:none!important}
+.ftxt{color:var(--body)!important}
+.fnum{font-stretch:89%}
+.frow{border-top:2px solid #F49426;padding-top:clamp(18px,3vh,32px)}
+#templates h2{text-wrap:balance}
+@media(max-width:760px){.fpin{padding-bottom:92px!important}.fpin .scn{min-height:0!important;padding:16px}.fctl{margin-top:14px}}
+@media(max-width:760px){.farrow{width:2.6rem;height:2.6rem}.fctl{gap:12px}}
+/* ===== make your own agent: AICSO numbered rows, no coloured cards ===== */
+.tcar{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(20px,3vw,48px);row-gap:0;overflow:visible!important;counter-reset:tpl;padding:0!important;margin-top:clamp(16px,3vh,32px)!important;border-bottom:1px solid var(--line)}
+.tcar .tc,.tcar .tc.c0,.tcar .tc.c1,.tcar .tc.c2,.tcar .tc.c3,.tcar .tc.c4{counter-increment:tpl;width:auto!important;height:auto!important;min-height:0!important;background:none!important;border:0!important;border-top:2px solid #F49426!important;border-radius:0!important;padding:clamp(14px,2.4vh,22px) 0!important;display:flex!important;flex-direction:row!important;align-items:baseline!important;justify-content:flex-start!important;gap:clamp(14px,2vw,24px);scroll-snap-align:none}
+.tcar .tc:before{content:counter(tpl,decimal-leading-zero);font-weight:300;font-stretch:89%;font-size:clamp(1.1rem,1.6vw,1.5rem);color:var(--ink);flex:none}
+.tcar .tc h3,.tcar .tc.c3 h3{font-size:clamp(1.1rem,1.7vw,1.6rem)!important;font-weight:800;font-stretch:89%;text-transform:uppercase;letter-spacing:-.02em;line-height:1.05;color:var(--ink)!important}
+@media(max-width:760px){.tcar{grid-template-columns:repeat(2,minmax(0,1fr))}.tcar .tc{flex-direction:column!important;gap:4px!important}}
+
+/* ===== features: normal section (no pinning), fixed-size stage, fixed controls ===== */
+#features.strip{height:auto!important;min-height:0!important;padding:0!important;display:block!important}
+#features .fpin{position:static!important;height:auto!important;display:block!important;padding:clamp(80px,9vw,120px) 0 clamp(48px,6vw,80px)!important}
+#features h2.fh{margin:0}
+.fstack{display:grid}
+.fit{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .35s ease,transform .35s ease,visibility 0s .35s}
+.fit.on{opacity:1;visibility:visible;transform:none;transition-delay:.12s,.12s,0s}
+.fstack .fh2{display:block;font-size:clamp(2.4rem,5.6vw,5rem)!important;font-weight:300;text-transform:uppercase;letter-spacing:-.02em;font-stretch:89%;line-height:1;color:var(--ink)}
+.fstack .fscn,.fstack .scn{min-width:0}
+.fctl{margin-top:clamp(24px,4vh,44px)!important}
+@media(max-width:760px){.fstack .fh2{font-size:clamp(2rem,10vw,3rem)!important}#features .fpin{padding-bottom:96px!important}}
+@media(prefers-reduced-motion:reduce){.fit{transition:none}}
+/* ===== FAQ: heading stays while the questions scroll, then scrolls away ===== */
+.faqhead{position:sticky!important;top:104px;align-self:start}
+@media(max-width:860px){.faqhead{position:relative!important;top:auto}}
+
+/* ===== statement / control / pricing / logo / say hello: theme pass ===== */
+#statement .big .w{font-weight:300;color:var(--cream)}
+#statement .big .w.s1{font-weight:800;color:var(--yellow)}
+#statement .big .w.c-yel{font-weight:800;color:#F49426}
+#statement .big .w.c-grn{font-weight:800;color:var(--green)}
+/* control: AICSO numbered rows, line icons, uppercase titles */
+#control .modes{counter-reset:m}
+#control .modes .tab{counter-increment:m;align-items:flex-start!important;text-align:left!important;border-top:2px solid #F49426!important;padding:22px 0 0!important;gap:12px!important;transform:none!important}
+#control .modes .tab:before{content:"0" counter(m)!important;position:static!important;display:block;width:auto!important;height:auto!important;background:none!important;font-weight:300;font-stretch:89%;font-size:clamp(1.2rem,1.7vw,1.6rem);line-height:1;color:var(--ink);border-radius:0}
+#control .modes .tab:after{display:none!important}
+#control .modes .tab .ic{background:none!important;border:0!important;box-shadow:none!important;width:auto!important;height:auto!important;display:block;transform:none!important}
+#control .modes .tab .ic svg{width:32px;height:32px}
+#control .modes .tab b{text-transform:uppercase;font-weight:800;font-stretch:89%;letter-spacing:-.02em;font-size:clamp(1.3rem,1.9vw,1.7rem);line-height:1.05;color:var(--ink);margin-bottom:10px}
+#control .modes .tab .d{margin:0!important;max-width:none!important;text-align:left;font-size:1rem;color:var(--body)}
+#control .modes .tab .viz{justify-content:flex-start!important;max-width:none!important}
+/* pricing: AICSO panel, ink selected state */
+.pp{border-radius:var(--r-panel)!important;border:1px solid var(--line)!important;box-shadow:none!important}
+#ptotal{font-weight:800!important;font-stretch:89%;letter-spacing:-.02em;font-size:clamp(2.6rem,5vw,4rem)!important;color:var(--ink)}
+.price .pp .parts,.price .pp .parts b{font-family:inherit!important;text-transform:uppercase;font-stretch:89%;font-weight:600!important;letter-spacing:.02em}
+.plab{text-transform:uppercase;font-weight:800!important;font-stretch:89%;letter-spacing:-.01em;font-size:1.1rem}
+.prow{border-top:1px solid var(--line)!important}
+.pp .po{background:#F4F6FA!important;border-radius:16px!important;font-weight:600}
+.pp .po b{font-family:inherit!important;font-size:.88rem!important;font-weight:600!important;color:var(--muted)!important}
+.pp .po:hover{background:#E9ECF3!important}
+.pp .po[aria-pressed="true"],.pp .po[data-c][aria-pressed="true"]{background:var(--ink)!important;color:var(--cream)!important;border-color:var(--ink)!important;box-shadow:none!important}
+.pp .po[aria-pressed="true"] b,.pp .po[data-c][aria-pressed="true"] b{color:var(--yellow)!important}
+/* logo + Voice, same size as the Rooman logo */
+.nav .logo{display:flex!important;align-items:center;gap:12px;width:auto!important;height:auto!important}
+.nav .logo img{position:static!important;height:34px;width:auto}
+.nav .logo .l-light{display:none!important}.nav .logo,.nav .logo:hover{text-decoration:none}
+.nav .logo .vbar{width:2px;height:34px;background:#F49426;flex:none}
+.nav .logo .vname{font-weight:800;font-size:2.1rem;letter-spacing:-.02em;line-height:1;color:#272B69}
+@media(max-width:560px){.nav .logo{gap:8px}.nav .logo img{height:26px}.nav .logo .vbar{height:26px}.nav .logo .vname{font-size:1.6rem}}
+.cf-brand{gap:clamp(14px,1.6vw,22px)}
+.cf-bar{height:clamp(46px,5vw,64px)}
+.cf-name{font-size:clamp(2.6rem,4.6vw,3.9rem);line-height:1}footer.cfoot .wm{margin-top:clamp(28px,3vw,44px)!important}
+@media(max-width:760px){.cf-name{font-size:2.4rem}.cf-bar{height:44px}}
+/* say hello: AICSO closing panel (wide yellow panel, big heading) */
+.final .wrap{max-width:1240px!important;width:100%!important;padding:clamp(36px,5vw,64px) clamp(20px,4vw,56px)!important}
+.final h2{font-size:clamp(2.4rem,4.6vw,3.75rem)!important}
+.final .lede{font-size:clamp(1.05rem,1.4vw,1.25rem);color:var(--ink)}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
@@ -1102,16 +1281,16 @@ footer.cfoot .cf-in{max-width:none!important;width:100%;margin:0!important;borde
 </style>
 </head>
 <body>
-<header class="nav scrolled" id="nav"><div class="wrap">
-<a class="logo" href="#top" aria-label="Rooman Voice, back to top"><img class="l-light" src="assets/Rooman_Logo_Light_on_Dark_1048px.png" alt="" width="131" height="34" aria-hidden="true"><img class="l-dark" src="assets/Rooman_Logo_Colour_1048px.png" alt="Rooman Technologies" width="131" height="34"></a>
+<header class="nav scrolled" id="nav"><div class="ld-progress" id="ldp" aria-hidden="true"></div><div class="wrap">
+<a class="logo" href="#top" aria-label="Rooman Voice, back to top"><img class="l-light" src="assets/Rooman_Logo_Light_on_Dark_1048px.png" alt="" width="131" height="34" aria-hidden="true"><img class="l-dark" src="assets/Rooman_Logo_Colour_1048px.png" alt="Rooman Technologies" width="131" height="34"><span class="vbar" aria-hidden="true"></span><span class="vname">Voice</span></a>
 <nav aria-label="Main"><a href="#features">Features</a><a href="#languages">Languages</a><a href="#control">Control</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
-<div class="actions"><a class="login" href="https://voice.rooman.com/login">Log in</a><a class="btn btn-ghost btn-sm" href="https://voice.rooman.com/signup">Start free</a><button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+<div class="actions"><a class="login" href="https://voice.rooman.com/login">Log in</a><a class="btn btn-primary btn-sm" href="https://voice.rooman.com/signup">Start free</a><button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
 </div>
 <div class="drawer" id="drawer"><a href="#features">Features</a><a href="#languages">Languages</a><a href="#control">Control</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="https://voice.rooman.com/login">Log in</a><a href="https://voice.rooman.com/signup">Start free</a></div></header>
 <main id="top" data-view="home">
 <section class="hero on" id="hero" data-v="home">
-<div class="wrap hero-grid"><div>
-<h1><span class="h-bold">Your own</span> <span class="h-light">voice agent</span></h1>
+<div class="hpills" aria-hidden="true"><span class="hpl q1" style="--bg:#F79E33;--fg:#1A1C1E;--i:0">Calls</span><span class="hpl q2" style="--bg:#508CCC;--fg:#1A1C1E;--i:1">Leads</span><span class="hpl q3" style="--bg:#E85338;--fg:#1A1C1E;--i:2">Transcripts</span><span class="hpl q4" style="--bg:#6D73C2;--fg:#fff;--i:3">CRM</span><span class="hpl q5" style="--bg:#2D7A3E;--fg:#fff;--i:4">Next steps</span><span class="hpl q6" style="--bg:#272B69;--fg:#fff;--i:5">Scores</span></div><div class="wrap hero-grid"><div>
+<h1><span class="h-bold">Your own</span> <span class="h-light">voice <span class="hl">agent</span></span></h1>
 <p class="lede">A voice agent with built-in CRM. It calls your leads and answers your line in your preferred language, then writes down every word, score and next step for your team.</p>
 <div class="cta"><a class="btn btn-primary ring-pulse" href="https://voice.rooman.com/#talk" data-demo>Talk to it now</a></div>
 </div>
@@ -1124,17 +1303,17 @@ footer.cfoot .cf-in{max-width:none!important;width:100%;margin:0!important;borde
 </div>
 </div>
 </section>
-<section class="stmt" id="statement" data-v="home" aria-label="Your team stops dialling cold lists"><div class="wrap"><div class="ddw"><svg class="dd d1" viewBox="0 0 120 120" fill="none" stroke="#1A1C1E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M60 14V106"/><path pathLength="1" d="M20 37L100 83"/><path pathLength="1" d="M20 83L100 37"/><path pathLength="1" d="M51 23L60 32L69 23"/><path pathLength="1" d="M51 97L60 88L69 97"/><path pathLength="1" d="M24 52L38 50L36 36"/><path pathLength="1" d="M96 68L82 70L84 84"/></svg><svg class="dd d2" viewBox="0 0 120 120" fill="none" stroke="#F49426" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M30 34c-6 22 8 54 36 70 8 5 16 3 20-4l-10-14-12 5C54 82 40 68 36 54l6-10-10-12c-1 1-2 1-2 2z"/><path pathLength="1" d="M74 34a28 28 0 0 1 20 20"/><path pathLength="1" d="M76 16a46 46 0 0 1 32 34"/></svg><svg class="dd d3" viewBox="0 0 120 120" fill="none" stroke="#1A1C1E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M30 24h60a4 4 0 0 1 4 4v72a4 4 0 0 1-4 4H30a4 4 0 0 1-4-4V28a4 4 0 0 1 4-4z"/><path pathLength="1" d="M46 16h28v14H46z"/><path pathLength="1" d="M37 54l6 6 10-12"/><path pathLength="1" d="M62 54h24"/><path pathLength="1" d="M37 78l6 6 10-12"/><path pathLength="1" d="M62 78h24"/><path pathLength="1" d="M62 96h16"/></svg><svg class="dd d4" viewBox="0 0 120 120" fill="none" stroke="#F49426" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M60 102a40 40 0 1 1 .1 0"/><path pathLength="1" d="M40 62l14 14 28-32"/><path pathLength="1" d="M104 14v18"/><path pathLength="1" d="M95 23h18"/><path pathLength="1" d="M14 20v12"/><path pathLength="1" d="M8 26h12"/></svg></div><p class="big" id="big"><span class="w">Your</span> <span class="w">team</span> <span class="w">stops</span> <span class="w">dialling</span> <span class="w">cold</span> <span class="w">lists.</span> <span class="w">It</span> <span class="w">works</span> <span class="w">through</span> <span class="w">every</span> <span class="w">number</span> <span class="w">and</span> <span class="w">hands</span> <span class="w">over</span> <span class="w">only</span> <span class="w">the</span> <span class="w">leads</span> <span class="w">ready</span> <span class="w">to</span> <span class="w">talk.</span> </p></div></section>
-<section class="strip fpinned" id="features" data-v="features" aria-label="Features"><div class="fpin"><div class="wrap"><h2 class="fh"><span class="fh1">Features.</span><span class="fh2 sw" id="fh2" aria-hidden="true">An agent that handles calls.</span></h2><div class="frow"><div class="fnum sw" id="fnum" aria-hidden="true">01</div><p class="ftxt sw" id="ftxt" aria-hidden="true">Set up a campaign and let the agent make the calls for you. It dials only within the hours you set, retries when nobody picks up, and keeps a cap on concurrent calls.</p><div class="fscn sw" id="fscn" aria-hidden="true"></div></div><div class="fbars" id="fbars"><button type="button" aria-label="Feature 1"><i></i></button><button type="button" aria-label="Feature 2"><i></i></button><button type="button" aria-label="Feature 3"><i></i></button><button type="button" aria-label="Feature 4"><i></i></button><button type="button" aria-label="Feature 5"><i></i></button><button type="button" aria-label="Feature 6"><i></i></button><button type="button" aria-label="Feature 7"><i></i></button></div><div class="fsr"><article><h3>An agent that handles calls.</h3><p>Set up a campaign and let the agent make the calls for you. It dials only within the hours you set, retries when nobody picks up, and keeps a cap on concurrent calls.</p></article><article><h3>An agent that knows.</h3><p>Give it your brochures, docs and website, and it knows them — answering from them mid-call. Anything outside your material gets a polite steer back, and the call closes if someone keeps pulling it off course.</p></article><article><h3>An agent that listens.</h3><p>When a human counsellor barges into a live call, the agent steps back and listens — following the whole conversation between your counsellor and the caller.</p></article><article><h3>An agent that learns.</h3><p>It learns from those human-to-human conversations: the questions callers ask, how your counsellors answer them, and the approach that works — and brings it into its own calls.</p></article><article><h3>An agent that adapts.</h3><p>Every past conversation feeds back in. The agent learns from all of them and gradually improves itself, so the more calls it makes, the better its answers get.</p></article><article><h3>An agent that scores.</h3><p>Every call ends with a 0–100 lead score, plus the caller’s intent, a follow-up date, any friend they referred and a quality grade for the call — with the recording and full transcript attached.</p></article><article><h3>An agent that follows up.</h3><p>When the call ends, it does what was promised: rings the caller back at the time they asked for, sends the brochure on WhatsApp or email, and alerts your team when a lead is ready — so no lead goes cold.</p></article></div></div></div></section>
-<section class="sec lang on" id="languages" data-v="languages"><div class="wrap lang-grid">
-<div class="rv"><h2>Speaks like a human.<br>In their own language.</h2><p class="lede">Thirteen languages, from English, Arabic and Hindi to Spanish, Japanese and Mandarin, with auto-detect.</p></div>
+<section class="stmt" id="statement" data-v="home" aria-label="Your team stops dialling cold lists"><div class="wrap"><div class="ddw"><svg class="dd d1" viewBox="0 0 120 120" fill="none" stroke="#1A1C1E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M60 14V106"/><path pathLength="1" d="M20 37L100 83"/><path pathLength="1" d="M20 83L100 37"/><path pathLength="1" d="M51 23L60 32L69 23"/><path pathLength="1" d="M51 97L60 88L69 97"/><path pathLength="1" d="M24 52L38 50L36 36"/><path pathLength="1" d="M96 68L82 70L84 84"/></svg><svg class="dd d2" viewBox="0 0 120 120" fill="none" stroke="#F49426" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M30 34c-6 22 8 54 36 70 8 5 16 3 20-4l-10-14-12 5C54 82 40 68 36 54l6-10-10-12c-1 1-2 1-2 2z"/><path pathLength="1" d="M74 34a28 28 0 0 1 20 20"/><path pathLength="1" d="M76 16a46 46 0 0 1 32 34"/></svg><svg class="dd d3" viewBox="0 0 120 120" fill="none" stroke="#1A1C1E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M30 24h60a4 4 0 0 1 4 4v72a4 4 0 0 1-4 4H30a4 4 0 0 1-4-4V28a4 4 0 0 1 4-4z"/><path pathLength="1" d="M46 16h28v14H46z"/><path pathLength="1" d="M37 54l6 6 10-12"/><path pathLength="1" d="M62 54h24"/><path pathLength="1" d="M37 78l6 6 10-12"/><path pathLength="1" d="M62 78h24"/><path pathLength="1" d="M62 96h16"/></svg><svg class="dd d4" viewBox="0 0 120 120" fill="none" stroke="#F49426" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M60 102a40 40 0 1 1 .1 0"/><path pathLength="1" d="M40 62l14 14 28-32"/><path pathLength="1" d="M104 14v18"/><path pathLength="1" d="M95 23h18"/><path pathLength="1" d="M14 20v12"/><path pathLength="1" d="M8 26h12"/></svg></div><p class="big" id="big"><span class="w s1">Your</span> <span class="w s1">team</span> <span class="w s1">stops</span> <span class="w s1">dialling</span> <span class="w s1">cold</span> <span class="w s1">lists.</span> <span class="w">It</span> <span class="w">works</span> <span class="w">through</span> <span class="w c-yel">every</span> <span class="w c-yel">number</span> <span class="w">and</span> <span class="w">hands</span> <span class="w">over</span> <span class="w">only</span> <span class="w">the</span> <span class="w c-grn">leads</span> <span class="w">ready</span> <span class="w">to</span> <span class="w">talk.</span> </p></div></section>
+<section class="strip" id="features" data-v="features" aria-label="Features"><div class="fpin"><div class="wrap"><h2 class="fh"><span class="fh1">Features.</span></h2><div class="fstack" id="fstack"></div><div class="fctl"><div class="fbars" id="fbars"><button type="button" aria-label="Feature 1"><i></i></button><button type="button" aria-label="Feature 2"><i></i></button><button type="button" aria-label="Feature 3"><i></i></button><button type="button" aria-label="Feature 4"><i></i></button><button type="button" aria-label="Feature 5"><i></i></button><button type="button" aria-label="Feature 6"><i></i></button><button type="button" aria-label="Feature 7"><i></i></button></div><div class="farr"><button type="button" class="farrow fprev" aria-label="Previous feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" class="farrow fnext" aria-label="Next feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div><div class="fsr"><article><h3>An agent that handles calls.</h3><p>Set up a campaign and let the agent make the calls for you. It dials only within the hours you set, retries when nobody picks up, and keeps a cap on concurrent calls.</p></article><article><h3>An agent that knows.</h3><p>Give it your brochures, docs and website, and it knows them — answering from them mid-call. Anything outside your material gets a polite steer back, and the call closes if someone keeps pulling it off course.</p></article><article><h3>An agent that listens.</h3><p>When a human counsellor barges into a live call, the agent steps back and listens — following the whole conversation between your counsellor and the caller.</p></article><article><h3>An agent that learns.</h3><p>It learns from those human-to-human conversations: the questions callers ask, how your counsellors answer them, and the approach that works — and brings it into its own calls.</p></article><article><h3>An agent that adapts.</h3><p>Every past conversation feeds back in. The agent learns from all of them and gradually improves itself, so the more calls it makes, the better its answers get.</p></article><article><h3>An agent that scores.</h3><p>Every call ends with a 0–100 lead score, plus the caller’s intent, a follow-up date, any friend they referred and a quality grade for the call — with the recording and full transcript attached.</p></article><article><h3>An agent that follows up.</h3><p>When the call ends, it does what was promised: rings the caller back at the time they asked for, sends the brochure on WhatsApp or email, and alerts your team when a lead is ready — so no lead goes cold.</p></article></div></div></div></section>
+<section class="sec lang on" id="languages" data-v="languages"><svg class="ldoo dk" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><defs><mask id="m1"><path class="mk" pathLength="1" d="M122 176C250 250 252 380 172 458" stroke="#fff" stroke-width="6"/></mask><mask id="m2"><path class="mk" pathLength="1" d="M946 150C1070 230 1082 340 996 410" stroke="#fff" stroke-width="6"/></mask><mask id="m3"><path class="mk" pathLength="1" d="M1010 484C1030 548 960 566 904 574" stroke="#fff" stroke-width="6"/></mask></defs><path class="dl" mask="url(#m1)" d="M122 176C250 250 252 380 172 458" stroke="#F49426"/><path class="dl" mask="url(#m2)" d="M946 150C1070 230 1082 340 996 410" stroke="#F49426"/><path class="dl" mask="url(#m3)" d="M1010 484C1030 548 960 566 904 574" stroke="#9A9CA0"/><g class="bb" style="--d:0.1s;--f:3.5s" transform="translate(56 104) rotate(-4 65 35)"><g class="fl"><path d="M8 14C30 5 90 4 120 12C128 30 127 42 118 50C90 58 62 56 46 55L28 69L30 55C14 53 6 46 7 32C6 24 7 18 8 14Z" fill="#EFEFEF" stroke="#1A1C1E"/><text x="66" y="38" text-anchor="middle" font-size="24" fill="#1A1C1E" stroke="none">Hello</text></g></g><g class="bb" style="--d:0.25s;--f:3.65s" transform="translate(880 66) rotate(3 65 35)"><g class="fl"><path d="M8 14C30 5 90 4 120 12C128 30 127 42 118 50C90 58 62 56 46 55L28 69L30 55C14 53 6 46 7 32C6 24 7 18 8 14Z" fill="#EFEFEF" stroke="#1A1C1E"/><text x="66" y="38" text-anchor="middle" font-size="24" fill="#1A1C1E" stroke="none">Hola</text></g></g><g class="bb" style="--d:0.4s;--f:3.8s" transform="translate(96 456) rotate(2 65 35)"><g class="fl"><path d="M8 14C30 5 90 4 120 12C128 30 127 42 118 50C90 58 62 56 46 55L28 69L30 55C14 53 6 46 7 32C6 24 7 18 8 14Z" fill="#EFEFEF" stroke="#F49426"/><text x="66" y="38" text-anchor="middle" font-size="22" fill="#F49426" stroke="none">नमस्ते</text></g></g><g class="bb" style="--d:0.55s;--f:3.95s" transform="translate(930 412) rotate(-3 65 35)"><g class="fl"><path d="M8 14C30 5 90 4 120 12C128 30 127 42 118 50C90 58 62 56 46 55L28 69L30 55C14 53 6 46 7 32C6 24 7 18 8 14Z" fill="#EFEFEF" stroke="#1A1C1E"/><text x="66" y="38" text-anchor="middle" font-size="22" fill="#1A1C1E" stroke="none">Bonjour</text></g></g><g class="bb" style="--d:0.7s;--f:4.1s" transform="translate(790 566) rotate(2 65 35)"><g class="fl"><path d="M8 14C30 5 90 4 120 12C128 30 127 42 118 50C90 58 62 56 46 55L28 69L30 55C14 53 6 46 7 32C6 24 7 18 8 14Z" fill="#EFEFEF" stroke="#9A9CA0"/><text x="66" y="38" text-anchor="middle" font-size="24" fill="#6B6E73" stroke="none">مرحبا</text></g></g><g transform="translate(70 268)"><g class="bb" style="--d:.85s;--f:4.6s"><g class="fl" stroke="#1A1C1E"><path d="M30 6C22 5 18 12 18 20L18 40C18 49 23 54 30 54C37 54 42 49 42 40L42 19C42 12 38 5 30 6Z"/><path d="M9 38C9 56 19 66 30 66C42 66 52 57 51 38"/><path d="M30 67L30 82M19 83L41 82"/><path d="M62 22C69 28 69 40 62 46" stroke="#F49426"/><path d="M71 14C83 26 83 42 71 54" stroke="#F49426"/><path d="M-2 22C-9 28 -9 40 -2 46" stroke="#F49426"/><path d="M-11 14C-23 26 -23 42 -11 54" stroke="#F49426"/></g></g></g><g transform="translate(1086 236)"><g class="bb" style="--d:1s;--f:5.2s"><g class="fl" stroke="#1A1C1E"><path d="M34 3C52 2 66 16 66 34C66 53 52 66 34 66C15 66 2 52 3 34C3 16 16 4 34 3Z"/><path d="M4 35C24 40 46 40 65 34" stroke="#9A9CA0"/><path d="M10 18C28 23 44 23 59 17" stroke="#9A9CA0"/><path d="M10 52C28 47 44 47 59 52" stroke="#9A9CA0"/><path d="M34 3C20 18 20 52 34 66C48 52 48 18 34 3" stroke="#F49426"/></g></g></g></g></svg><svg class="ldoo mb" viewBox="0 0 400 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><defs><mask id="m4"><path class="mk" pathLength="1" d="M130 74C190 70 230 80 262 104" stroke="#fff" stroke-width="8"/></mask></defs><path class="dl" mask="url(#m4)" d="M130 74C190 70 230 80 262 104" stroke="#F49426"/><g class="bb" style="--d:0.1s;--f:3.5s" transform="translate(14 50) rotate(-4 65 35)"><g class="fl"><path d="M8 14C30 5 90 4 120 12C128 30 127 42 118 50C90 58 62 56 46 55L28 69L30 55C14 53 6 46 7 32C6 24 7 18 8 14Z" fill="#EFEFEF" stroke="#1A1C1E"/><text x="66" y="38" text-anchor="middle" font-size="26" fill="#1A1C1E" stroke="none">Hello</text></g></g><g class="bb" style="--d:0.3s;--f:3.6999999999999997s" transform="translate(262 92) rotate(3 65 35)"><g class="fl"><path d="M8 14C30 5 90 4 120 12C128 30 127 42 118 50C90 58 62 56 46 55L28 69L30 55C14 53 6 46 7 32C6 24 7 18 8 14Z" fill="#EFEFEF" stroke="#1A1C1E"/><text x="66" y="38" text-anchor="middle" font-size="26" fill="#1A1C1E" stroke="none">Hola</text></g></g><g class="bb" style="--d:0.5s;--f:3.9s" transform="translate(20 650) rotate(2 65 35)"><g class="fl"><path d="M8 14C30 5 90 4 120 12C128 30 127 42 118 50C90 58 62 56 46 55L28 69L30 55C14 53 6 46 7 32C6 24 7 18 8 14Z" fill="#EFEFEF" stroke="#F49426"/><text x="66" y="38" text-anchor="middle" font-size="24" fill="#F49426" stroke="none">नमस्ते</text></g></g><g class="bb" style="--d:0.7s;--f:4.1s" transform="translate(250 640) rotate(-2 65 35)"><g class="fl"><path d="M8 14C30 5 90 4 120 12C128 30 127 42 118 50C90 58 62 56 46 55L28 69L30 55C14 53 6 46 7 32C6 24 7 18 8 14Z" fill="#EFEFEF" stroke="#9A9CA0"/><text x="66" y="38" text-anchor="middle" font-size="26" fill="#6B6E73" stroke="none">مرحبا</text></g></g></g></svg><div class="wrap lang-grid">
+<div class="rv"><h2><span class="ha">Speaks like a human.</span><span class="hb">In their own language.</span></h2><p class="lede">Thirteen languages, from English, Arabic and Hindi to Spanish, Japanese and Mandarin, with auto-detect.</p></div>
 <div class="lcard rv" style="--rd:.15s" aria-label="Languages">
 <div class="lc-top"><span class="status"><span class="dot"></span>Auto-detect</span><span>Any language</span></div>
 <div class="det-wave"><div class="wave" id="langWave" data-wave="46" aria-hidden="true"></div><span class="scan" aria-hidden="true"></span></div>
-<div class="bigg" id="bigg" lang="en">Hi there</div>
+<div class="bigg" id="bigg" lang="en">Hi there</div><svg class="gwave" viewBox="0 0 240 28" aria-hidden="true" focusable="false"><g class="gw"><path d="M0 14C8 14 9 5 16 5C23 5 23 23 30 23C37 23 37 8 44 8C51 8 51 20 58 20C65 20 65 11 72 11C80 11 80 14 86 14C94 14 95 4 102 4C109 4 109 24 116 24C123 24 123 7 130 7C137 7 137 21 144 21C151 21 151 11 158 11C166 11 166 14 172 14C180 14 181 5 188 5C195 5 195 23 202 23C209 23 209 8 216 8C223 8 223 20 230 20C237 20 237 14 244 14C252 14 253 5 260 5C267 5 267 23 274 23C281 23 281 8 288 8C295 8 295 20 302 20C309 20 309 11 316 11C324 11 324 14 330 14C338 14 339 4 346 4C353 4 353 24 360 24C367 24 367 7 374 7C381 7 381 21 388 21C395 21 395 11 402 11C410 11 410 14 416 14" fill="none" stroke="#F49426" stroke-width="1.8" stroke-linecap="round"/></g></svg>
 </div></div></section>
 <div class="ctpin" id="ctpin"><div class="ctstage"><section class="sec sup dark" id="control" data-v="control"><div class="wrap sup-grid">
-<div class="rv"><h2>Listen in. Steer. Take over.</h2>
+<div class="rv"><h2><span class="ha">Listen in. Steer.</span> <span class="hb">Take over.</span></h2>
 <div class="modes" role="tablist" aria-label="Control">
 <button class="tab" role="tab" id="tab-listen" data-m="listen" aria-selected="true" aria-controls="console"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></span><span class="tx"><b>Hear both sides. Silently.</b><span class="d">Drop into any live call from the dashboard. The caller hears nothing; you hear everything.</span></span><span class="viz" aria-hidden="true"><svg viewBox="0 0 260 70" fill="none"><circle cx="34" cy="48" r="9" fill="#1A1C1E" opacity=".85"/><circle cx="226" cy="48" r="9" fill="#1A1C1E" opacity=".85"/><path class="vw" d="M48 48h20l6-14 8 28 8-34 8 40 8-30 6 10h22l6-8 8 18 6-10h26" stroke="#1A1C1E" stroke-opacity=".35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="vd" d="M130 12v22" stroke="#F49426" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/><circle cx="130" cy="9" r="7" fill="#F49426"/><path d="M126 9v-1.2a4 4 0 0 1 8 0V9" stroke="#1A1C1E" stroke-width="1.4" stroke-linecap="round"/></svg></span><span class="prog"></span></button>
 <button class="tab" role="tab" id="tab-guide" data-m="guide" aria-selected="false" aria-controls="console"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg></span><span class="tx"><b>Type a line. It says it, in its own voice.</b><span class="d">Spot an opening? Type it. The agent works your line into the conversation without missing a beat.</span></span><span class="viz" aria-hidden="true"><span class="v-type">Mention the Saturday open house<i class="caret"></i></span><svg class="v-arrow" viewBox="0 0 40 20" fill="none"><path d="M4 10h30M26 3l8 7-8 7" stroke="#F49426" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="prog"></span></button>
@@ -1150,18 +1329,18 @@ footer.cfoot .cf-in{max-width:none!important;width:100%;margin:0!important;borde
 <div class="node sv"><div class="c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><small>You</small><em id="svState">Listening</em></div>
 </div><div class="cons" id="cons"></div></div></div></div>
 </div></section>
-<section class="sec" id="templates" data-spy="control" data-v="control"><div class="wrap"><div class="sec-head rv"><h2>Make your own agent. Exactly as you need it.</h2></div>
+<section class="sec" id="templates" data-spy="control" data-v="control"><div class="wrap"><div class="sec-head rv"><h2><span class="ha">Make your own agent.</span> <span class="hb">Exactly as you need it.</span></h2></div>
 <div class="tcar rv" tabindex="0" aria-label="Templates"><article class="tc c0"><h3>Admissions counsellor</h3></article><article class="tc c1"><h3>Lead qualifier</h3></article><article class="tc c2"><h3>Appointment booking</h3></article><article class="tc c3"><h3>Real estate</h3></article><article class="tc c4"><h3>Insurance advisor</h3></article><article class="tc c0"><h3>HR screener</h3></article><article class="tc c1"><h3>Customer support</h3></article><article class="tc c2"><h3>Follow-up</h3></article><article class="tc c3"><h3>Collections</h3></article><article class="tc c4"><h3>Product demo</h3></article><article class="tc c0"><h3>Subject expert</h3></article></div><p class="note rv">Pick a template, modify it to your needs, and start calling.</p></div></section></div></div>
-<section class="sec price dark" id="pricing" data-v="pricing"><div class="wrap"><div class="sec-head rv"><h2>Choose your own providers.<br><span class="soft">Choose your own price.</span></h2></div>
+<section class="sec price dark" id="pricing" data-v="pricing"><div class="wrap"><div class="sec-head rv"><h2><span class="ha">Choose your own providers.</span><span class="hb">Choose your own price.</span></h2></div>
 <div class="pp rv"><div class="pp-top"><div class="total"><b id="ptotal">~$0.0335</b><span class="sr" id="pnote">Cost per minute about $0.0335</span></div><div class="parts"><span class="c-stt">Speech-to-text <b id="pp-stt">$0.0077</b></span><span class="c-llm">Language model <b id="pp-llm">$0.0002</b></span><span class="c-tts">Voice <b id="pp-tts">$0.0256</b></span></div></div><div class="pbar" aria-hidden="true"><i class="b-stt" id="bar-stt"></i><i class="b-llm" id="bar-llm"></i><i class="b-tts" id="bar-tts"></i></div><div class="prow" role="group" aria-label="Speech-to-text"><div class="plab">Speech-to-text</div><div class="popts"><button type="button" class="po" data-c="stt" data-p="0.0077" aria-pressed="true"><span>Deepgram</span><b>$0.0077/min</b></button><button type="button" class="po" data-c="stt" data-p="0.0065" aria-pressed="false"><span>ElevenLabs STT</span><b>$0.0065/min</b></button><button type="button" class="po" data-c="stt" data-p="0.0060" aria-pressed="false"><span>OpenAI Whisper</span><b>$0.0060/min</b></button><button type="button" class="po" data-c="stt" data-p="0.0100" aria-pressed="false"><span>AWS Transcribe</span><b>$0.0100/min</b></button></div></div><div class="prow" role="group" aria-label="Language model"><div class="plab">Language model</div><div class="popts"><button type="button" class="po" data-c="llm" data-p="0.0002" aria-pressed="true"><span>GPT-4o mini</span><b>$0.0002/min</b></button><button type="button" class="po" data-c="llm" data-p="0.0035" aria-pressed="false"><span>GPT-4o</span><b>$0.0035/min</b></button><button type="button" class="po" data-c="llm" data-p="0.0013" aria-pressed="false"><span>Claude 3.5 Haiku</span><b>$0.0013/min</b></button><button type="button" class="po" data-c="llm" data-p="0.0001" aria-pressed="false"><span>Gemini 2.0 Flash</span><b>$0.0001/min</b></button></div></div><div class="prow" role="group" aria-label="Voice"><div class="plab">Voice</div><div class="popts"><button type="button" class="po" data-c="tts" data-p="0.0600" aria-pressed="false"><span>ElevenLabs</span><b>$0.0600/min</b></button><button type="button" class="po" data-c="tts" data-p="0.0256" aria-pressed="true"><span>Sarvam AI</span><b>$0.0256/min</b></button><button type="button" class="po" data-c="tts" data-p="0.0113" aria-pressed="false"><span>OpenAI TTS</span><b>$0.0113/min</b></button><button type="button" class="po" data-c="tts" data-p="0.0120" aria-pressed="false"><span>AWS Polly</span><b>$0.0120/min</b></button></div></div></div></div></section>
-<section class="sec" id="faq" data-v="faq"><div class="wrap"><div class="faqgrid"><div class="faqhead rv"><i class="q q1" aria-hidden="true">?</i><i class="q q2" aria-hidden="true">?</i><i class="q q3" aria-hidden="true">?</i><h2>Frequent. Questions.</h2></div><div class="faq rv"><details><summary>Will it sound like a robot?</summary><p>No. Pick a voice from ElevenLabs, Sarvam, OpenAI, Azure, Google or Amazon Polly, or clone your own in Voice Lab.</p></details><details><summary>Can I set my own price per minute?</summary><p>Yes. A minute costs what the providers you pick cost: go budget or premium on listening, thinking and speaking, and the pricing section shows the price as you choose.</p></details><details><summary>Can I choose which AI providers my agent uses?</summary><p>Yes, for every agent. Already have OpenAI, Deepgram, ElevenLabs or other accounts? Add your keys in Company Settings.</p></details><details><summary>Which languages does it speak?</summary><p>English, Arabic, Hindi, Spanish, French, German, Portuguese, Italian, Russian, Japanese, Mandarin and Korean. Set one per agent, or let it auto-detect.</p></details><details><summary>How is a minute counted?</summary><p>Per started minute: a 61-second call counts as two. Calls nobody answers are logged as no-answer.</p></details><details><summary>What happens when a caller asks for a real person?</summary><p>It warm-transfers to your team in priority order. If nobody is free, it offers the caller a callback.</p></details><details><summary>Can I use my own phone numbers?</summary><p>Yes. Connect your Vobiz, Exotel or Twilio trunk, or start on a number we lease you for 15 days.</p></details><details><summary>How do you keep us on the right side of calling rules?</summary><p>Calls go out only in the hours you set, and numbers on the Do-Not-Call list are never dialled.</p></details><details><summary>Is our data separate from everyone else’s?</summary><p>Yes. Every company is isolated, credentials are encrypted, and roles decide who sees what.</p></details><details><summary>Does it work with our CRM?</summary><p>It is one: leads, pipeline, tasks and reports are built in. It also syncs with Zoho CRM and has webhooks and a REST API.</p></details></div></div></div></section>
+<section class="sec" id="faq" data-v="faq"><div class="wrap"><div class="faqgrid"><div class="faqhead rv"><i class="q q1" aria-hidden="true">?</i><i class="q q2" aria-hidden="true">?</i><i class="q q3" aria-hidden="true">?</i><h2><span class="ha">Frequently</span><span class="hb">asked questions.</span></h2></div><div class="faq rv"><details><summary>Will it sound like a robot?</summary><p>No. Pick a voice from ElevenLabs, Sarvam, OpenAI, Azure, Google or Amazon Polly, or clone your own in Voice Lab.</p></details><details><summary>Can I set my own price per minute?</summary><p>Yes. A minute costs what the providers you pick cost: go budget or premium on listening, thinking and speaking, and the pricing section shows the price as you choose.</p></details><details><summary>Can I choose which AI providers my agent uses?</summary><p>Yes, for every agent. Already have OpenAI, Deepgram, ElevenLabs or other accounts? Add your keys in Company Settings.</p></details><details><summary>Which languages does it speak?</summary><p>English, Arabic, Hindi, Spanish, French, German, Portuguese, Italian, Russian, Japanese, Mandarin and Korean. Set one per agent, or let it auto-detect.</p></details><details><summary>How is a minute counted?</summary><p>Per started minute: a 61-second call counts as two. Calls nobody answers are logged as no-answer.</p></details><details><summary>What happens when a caller asks for a real person?</summary><p>It warm-transfers to your team in priority order. If nobody is free, it offers the caller a callback.</p></details><details><summary>Can I use my own phone numbers?</summary><p>Yes. Connect your Vobiz, Exotel or Twilio trunk, or start on a number we lease you for 15 days.</p></details><details><summary>How do you keep us on the right side of calling rules?</summary><p>Calls go out only in the hours you set, and numbers on the Do-Not-Call list are never dialled.</p></details><details><summary>Is our data separate from everyone else’s?</summary><p>Yes. Every company is isolated, credentials are encrypted, and roles decide who sees what.</p></details><details><summary>Does it work with our CRM?</summary><p>It is one: leads, pipeline, tasks and reports are built in. It also syncs with Zoho CRM and has webhooks and a REST API.</p></details></div></div></div></section>
 <section class="final sec" data-v="home"><div class="wrap"><div class="wave" id="finalWave" data-wave="52" aria-hidden="true"></div><h2 class="rv">Say hello.</h2><p class="lede rv">Or talk to it now: it rings your phone</p>
-<div class="cta rv"><a class="btn btn-primary ring-pulse" href="https://voice.rooman.com/#talk" data-demo>Talk to it now</a><a class="btn btn-outline" href="https://voice.rooman.com/signup">Start free →</a></div></div></section>
+<div class="cta rv"><a class="btn btn-primary ring-pulse" href="https://voice.rooman.com/#talk" data-demo>Talk to it now</a><a class="btn btn-outline" href="https://voice.rooman.com/signup">Start free →</a></div><form class="hello" id="helloForm" novalidate><div class="hrow2"><div class="hf"><label for="hname">Name <i>(optional)</i></label><input id="hname" name="name" type="text" autocomplete="name" maxlength="100"></div><div class="hf"><label for="hmail">Email <i>(optional)</i></label><input id="hmail" name="email" type="email" autocomplete="email" maxlength="120"></div></div><div class="hf"><label for="hmsg">Message</label><textarea id="hmsg" name="message" rows="3" maxlength="3000" placeholder="Write us a message…" required></textarea></div><input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn btn-primary hsend" type="submit">Send Message</button><p class="hnote" id="hnote" role="status" aria-live="polite"></p></form></div></section>
 </main>
 <footer class="cfoot"><div class="cf-in">
 <div class="cf-top">
 <a class="cf-brand" href="https://rooman.com" rel="noopener" aria-label="Rooman Technologies"><img src="assets/Rooman_Logo_Light_on_Dark_1048px.png" alt="Rooman Technologies" width="230" height="60"><span class="cf-bar" aria-hidden="true"></span><span class="cf-name">Voice</span></a>
-<nav class="cf-links" aria-label="Rooman products"><a href="https://rooman.com" rel="noopener">Rooman</a><a href="https://rooman.com/build/aicxo" rel="noopener">AICXO</a><a href="https://rooman-ai-cso.pages.dev/" rel="noopener">AI CSO</a><a class="cur" href="https://crm.rooman.net/" rel="noopener" aria-current="page">CRM</a></nav>
+<nav class="cf-links" aria-label="Rooman products"><a href="https://rooman.com" rel="noopener">Rooman</a><a href="https://rooman.com/build/aicxo" rel="noopener">AICXO</a><a href="https://rooman-ai-cso.pages.dev/" rel="noopener">AI CSO</a><a class="cur" href="https://rooman-sales-crm-omega.vercel.app/" rel="noopener" aria-current="page">CRM</a></nav>
 </div>
 <img class="wm" src="assets/Rooman_Wordmark_Watermark.svg" alt="" aria-hidden="true" width="1328" height="275">
 <p class="cf-legal">© 2026 Rooman Technologies Limited · Bengaluru, India</p>
@@ -1235,23 +1414,55 @@ var SC=[
  function(){var L=Math.PI*74;return '<div class="sgauge"><svg viewBox="0 0 190 104"><path d="M21 95 A74 74 0 0 1 169 95" class="gt"/><path d="M21 95 A74 74 0 0 1 169 95" class="gf" style="stroke-dasharray:'+L+';--L:'+L+';stroke-dashoffset:'+(L*.18)+'"/></svg><b>82</b><span class="mn">lead score</span></div><ul class="chips">'+[['Intent','Joining this month'],['Follow-up','Tue, 11:00'],['Referral','1 friend · number saved'],['Call quality','Grade A']].map(function(r){return '<li><span class="mn">'+r[0]+'</span>'+r[1]+'</li>'}).join('')+'</ul>'},
  function(){return mono('call ended · 4:12 · following up')+rowsA([['Callback','Tue, 11:00 — when they asked','Done'],['WhatsApp','Course brochure sent','Done'],['Team','Meera alerted: hot lead','Done']])}
 ];
-var FD=[["An agent that handles calls.", "Set up a campaign and let the agent make the calls for you. It dials only within the hours you set, retries when nobody picks up, and keeps a cap on concurrent calls."], ["An agent that knows.", "Give it your brochures, docs and website, and it knows them — answering from them mid-call. Anything outside your material gets a polite steer back, and the call closes if someone keeps pulling it off course."], ["An agent that listens.", "When a human counsellor barges into a live call, the agent steps back and listens — following the whole conversation between your counsellor and the caller."], ["An agent that learns.", "It learns from those human-to-human conversations: the questions callers ask, how your counsellors answer them, and the approach that works — and brings it into its own calls."], ["An agent that adapts.", "Every past conversation feeds back in. The agent learns from all of them and gradually improves itself, so the more calls it makes, the better its answers get."], ["An agent that scores.", "Every call ends with a 0–100 lead score, plus the caller’s intent, a follow-up date, any friend they referred and a quality grade for the call — with the recording and full transcript attached."], ["An agent that follows up.", "When the call ends, it does what was promised: rings the caller back at the time they asked for, sends the brochure on WhatsApp or email, and alerts your team when a lead is ready — so no lead goes cold."]],fsec=$('#features'),fh2=$('#fh2'),fnum=$('#fnum'),ftxt=$('#ftxt'),fb=$$('#fbars button'),fcur=-1,fto;
-function fset(i){if(i===fcur)return;var first=fcur<0;fcur=i;var els=[fh2,fnum,ftxt,fscn];
- function put(){var j=fcur;fh2.textContent=FD[j][0];fnum.textContent=('0'+(j+1)).slice(-2);ftxt.textContent=FD[j][1];fscn.innerHTML='<div class="scn">'+SC[j]()+'</div>'}
- if(first||reduce){put();return}
- els.forEach(function(e){e.classList.add('out')});clearTimeout(fto);
- fto=setTimeout(function(){put();els.forEach(function(e){e.classList.remove('out')})},230)}
-function fpin(){var r=fsec.getBoundingClientRect(),total=fsec.offsetHeight-innerHeight;var p=total>0?Math.max(0,Math.min(.9999,-r.top/total)):0;var n=p*FD.length,i=Math.floor(n);fset(i);
- fb.forEach(function(b,k){b.firstChild.style.transform='scaleX('+(k<i?1:k===i?(n-i):0)+')'})}
-fb.forEach(function(b,k){b.addEventListener('click',function(){var total=fsec.offsetHeight-innerHeight;window.scrollTo({top:fsec.offsetTop+total*((k+.5)/FD.length),behavior:reduce?'auto':'smooth'})})});
-window.addEventListener('scroll',fpin,{passive:true});window.addEventListener('resize',fpin);
+var FD=[["An agent that handles calls.", "Set up a campaign and let the agent make the calls for you. It dials only within the hours you set, retries when nobody picks up, and keeps a cap on concurrent calls."], ["An agent that knows.", "Give it your brochures, docs and website, and it knows them — answering from them mid-call. Anything outside your material gets a polite steer back, and the call closes if someone keeps pulling it off course."], ["An agent that listens.", "When a human counsellor barges into a live call, the agent steps back and listens — following the whole conversation between your counsellor and the caller."], ["An agent that learns.", "It learns from those human-to-human conversations: the questions callers ask, how your counsellors answer them, and the approach that works — and brings it into its own calls."], ["An agent that adapts.", "Every past conversation feeds back in. The agent learns from all of them and gradually improves itself, so the more calls it makes, the better its answers get."], ["An agent that scores.", "Every call ends with a 0–100 lead score, plus the caller’s intent, a follow-up date, any friend they referred and a quality grade for the call — with the recording and full transcript attached."], ["An agent that follows up.", "When the call ends, it does what was promised: rings the caller back at the time they asked for, sends the brochure on WhatsApp or email, and alerts your team when a lead is ready — so no lead goes cold."]],fsec=$('#features'),fb=$$('#fbars button'),fcur=-1,fstack=$('#fstack'),fit=[];
+function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+FD.forEach(function(d,j){var el=document.createElement('div');el.className='fit';el.setAttribute('aria-hidden','true');
+ el.innerHTML='<div class="fh2">'+esc(d[0])+'</div><div class="frow"><div class="fnum">'+('0'+(j+1)).slice(-2)+'</div><p class="ftxt">'+esc(d[1])+'</p><div class="fscn"><div class="scn">'+SC[j]()+'</div></div></div>';
+ fstack.appendChild(el);fit.push(el)});
+function fset(i){if(i===fcur)return;fcur=i;
+ fit.forEach(function(el,j){el.classList.toggle('on',j===i)});
+ var sc=fit[i].querySelector('.fscn');sc.innerHTML='<div class="scn">'+SC[i]()+'</div>';
+ fb.forEach(function(b,k){b.firstChild.style.transform='scaleX('+(k<=i?1:0)+')';b.setAttribute('aria-current',k===i?'true':'false')})}
+function fgo(k){var N=FD.length;fset((k+N)%N)}
+fb.forEach(function(b,k){b.addEventListener('click',function(){fgo(k)})});
+var fpv=$('.fprev'),fnx=$('.fnext');
+if(fpv)fpv.addEventListener('click',function(){fgo(fcur-1)});
+if(fnx)fnx.addEventListener('click',function(){fgo(fcur+1)});
+// autoplay: every 4s while the Features section is on screen and the visitor is idle
+var lastAct=Date.now(),lastStep=0;
+['wheel','touchstart','touchmove','keydown','pointerdown','click','mousemove','scroll'].forEach(function(ev){window.addEventListener(ev,function(){lastAct=Date.now()},{passive:true})});
+if(!reduce)setInterval(function(){if(document.hidden)return;var r=fsec.getBoundingClientRect();if(r.bottom<80||r.top>innerHeight-80)return;var now=Date.now();if(now-lastAct<4000||now-lastStep<4000)return;lastStep=now;fgo(fcur+1)},500);
+
 // pricing picker
 var pr={stt:0,llm:0,tts:0};
 function ptotal(){var t=0,v={};['stt','llm','tts'].forEach(function(c){var b=$('.po[data-c="'+c+'"][aria-pressed="true"]');v[c]=b?parseFloat(b.dataset.p):0;t+=v[c];var el=$('#pp-'+c);if(el)el.textContent='$'+v[c].toFixed(4)});
  ['stt','llm','tts'].forEach(function(c){$('#bar-'+c).style.flexGrow=Math.max(Math.round(v[c]*10000),6)});
  $('#ptotal').textContent='~$'+t.toFixed(4);$('#pnote').textContent='Cost per minute about $'+t.toFixed(4)}
 $$('.po').forEach(function(b){b.addEventListener('click',function(){$$('.po[data-c="'+b.dataset.c+'"]').forEach(function(o){o.setAttribute('aria-pressed',o===b)});ptotal()})});
-fpin();ptotal();
+fset(0);ptotal();
 })();
 })();
+(function(){var s=document.getElementById("languages");if(!s)return;var d=s.querySelectorAll(".ldoo");function go(){d.forEach(function(x){x.classList.add("in")})}if(!("IntersectionObserver"in window)){go();return}var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){go();o.disconnect()}},{threshold:.25});o.observe(s)})();
+(function(){
+/* Delivery: FormSubmit (no key in the page). The first ever submission sends an activation email to corporate@rooman.com that must be confirmed once. */
+var ENDPOINT="https://formsubmit.co/ajax/corporate@rooman.com";
+var f=document.getElementById("helloForm");if(!f)return;
+var nm=f.elements.name,em=f.elements.email,ms=f.elements.message,hp=f.elements._honey,btn=f.querySelector(".hsend"),n=document.getElementById("hnote");
+function say(t,c){n.textContent=t;n.className="hnote "+(c||"")}
+[nm,em,ms].forEach(function(x){x.addEventListener("input",function(){x.classList.remove("bad")})});
+f.addEventListener("submit",function(ev){ev.preventDefault();
+ var m=ms.value.trim(),e=em.value.trim(),bad=false;
+ if(!m){ms.classList.add("bad");bad=true;say("Please write a message.","err");ms.focus()}
+ else if(e&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e)){em.classList.add("bad");bad=true;say("Please enter a valid email address, or leave it empty.","err");em.focus()}
+ if(bad)return;
+ if(hp.value){say("Thank you! Your message has been sent.","ok");f.reset();return}
+ btn.disabled=true;say("Sending…");
+ var body={name:nm.value.trim()||"(not given)",email:e||"(not given)",message:m,_subject:"Hello from Rooman Voice landing page",_template:"table",_captcha:"false"};
+ if(e)body._replyto=e;
+ fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(body)})
+ .then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d}})})
+ .then(function(x){if(x.ok&&String(x.d.success)!=="false"){say("Thank you! Your message has been sent to our team.","ok");f.reset()}else{throw new Error("fail")}})
+ .catch(function(){say("Sorry, we could not send your message. Please try again, or email corporate@rooman.com directly.","err")})
+ .then(function(){btn.disabled=false})})})();
+(function(){var b=document.getElementById("ldp");if(!b)return;function u(){var d=document.documentElement.scrollHeight-innerHeight;b.style.setProperty("--sp",d>0?Math.min(1,scrollY/d):0)}addEventListener("scroll",u,{passive:true});addEventListener("resize",u);u()})();
 </script></body></html>
