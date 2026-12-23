@@ -1355,6 +1355,19 @@ h2 .ha{font-weight:800}h2 .hb{font-weight:300}
 .btn-mic .bmic{width:1.35rem;height:1.35rem;flex:none;transform-origin:50% 100%;animation:micnod 2.8s ease-in-out infinite}
 @keyframes micnod{0%,60%,100%{transform:scale(1)}72%{transform:scale(1.18)}84%{transform:scale(.96)}}
 @media(prefers-reduced-motion:reduce){.btn-mic .bmic{animation:none}}
+#control .modes .tab{transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease!important;will-change:transform}
+#control .modes .tab:hover,#control .modes .tab:focus-within{transform:translateY(-10px) scale(1.025)!important;box-shadow:0 26px 44px -22px rgba(26,28,30,.38)!important;z-index:2}
+#control .modes .tab .ic{transition:transform .45s cubic-bezier(.34,1.56,.64,1)!important}
+#control .modes .tab:hover .ic{transform:translateY(-4px) rotate(-8deg) scale(1.22)!important}
+#control .modes .tab:before{transition:transform .45s cubic-bezier(.2,.8,.2,1),letter-spacing .45s ease!important;transform-origin:left center}
+#control .modes .tab:hover:before{transform:scale(1.35)!important}
+#control .modes .tab b{display:block;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+#control .modes .tab:hover b{transform:translateX(6px)}
+#control .modes .tab .d{display:block;transition:transform .45s cubic-bezier(.2,.8,.2,1) .04s}
+#control .modes .tab:hover .d{transform:translateX(6px)}
+#control .modes .tab .viz{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+#control .modes .tab:hover .viz{transform:scale(1.08)}
+@media(prefers-reduced-motion:reduce){#control .modes .tab,#control .modes .tab *{transition:none!important}#control .modes .tab:hover,#control .modes .tab:hover *{transform:none!important}}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
