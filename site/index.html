@@ -1784,9 +1784,9 @@ f.addEventListener("submit",function(ev){ev.preventDefault();
  .then(function(){btn.disabled=false})})})();
 (function(){var b=document.getElementById("ldp");if(!b)return;function u(){var d=document.documentElement.scrollHeight-innerHeight;b.style.setProperty("--sp",d>0?Math.min(1,scrollY/d):0)}addEventListener("scroll",u,{passive:true});addEventListener("resize",u);u()})();
 
-(function(){var badge=document.querySelector('.builtby'),strip=document.getElementById('footStrip');if(!badge||!strip)return;
+(function(){var badge=document.querySelector('.builtby'),panel=document.querySelector('.foot-panel');if(!badge||!panel)return;
 function place(){badge.style.bottom='';var bar=document.getElementById('mobDemo'),base=parseFloat(getComputedStyle(badge).bottom);
  if(bar&&bar.classList.contains('show')&&bar.offsetHeight)base=bar.offsetHeight+8;
- badge.style.bottom=Math.max(base,innerHeight-strip.getBoundingClientRect().top+12)+'px'}
+ badge.style.bottom=Math.max(base,innerHeight-panel.getBoundingClientRect().bottom+14)+'px'}
 addEventListener('scroll',place,{passive:true});addEventListener('resize',place);place()})();
 </script></body></html>
