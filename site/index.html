@@ -1344,6 +1344,9 @@ h2 .ha{font-weight:800}h2 .hb{font-weight:300}
 #control .modes .tab:nth-child(2){background:#F9D460!important}
 #control .modes .tab:nth-child(3){background:#7DCA86!important}
 #control .modes .tab .d,#control .modes .tab:before{color:var(--ink)!important}
+.farrow.off{visibility:hidden;pointer-events:none}
+.faqhead h2 .hb{font-weight:800!important}
+.faq details[open],.faq details:nth-child(n)[open]{background:#2D7A3E!important;color:#fff!important}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
@@ -1500,7 +1503,8 @@ FD.forEach(function(d,j){var el=document.createElement('div');el.className='fit'
 function fset(i){if(i===fcur)return;fcur=i;
  fit.forEach(function(el,j){el.classList.toggle('on',j===i)});
  var sc=fit[i].querySelector('.fscn');sc.innerHTML='<div class="scn">'+SC[i]()+'</div>';
- fb.forEach(function(b,k){b.firstChild.style.transform='scaleX('+(k<=i?1:0)+')';b.setAttribute('aria-current',k===i?'true':'false')})}
+ fb.forEach(function(b,k){b.firstChild.style.transform='scaleX('+(k<=i?1:0)+')';b.setAttribute('aria-current',k===i?'true':'false')});
+ var _p=$('.fprev'),_n=$('.fnext');if(_p)_p.classList.toggle('off',i===0);if(_n)_n.classList.toggle('off',i===FD.length-1)}
 function fgo(k){var N=FD.length;fset((k+N)%N)}
 fb.forEach(function(b,k){b.addEventListener('click',function(){fgo(k)})});
 var fpv=$('.fprev'),fnx=$('.fnext');
@@ -1511,6 +1515,8 @@ var lastAct=Date.now(),lastStep=0;
 ['wheel','touchstart','touchmove','keydown','pointerdown','click','mousemove','scroll'].forEach(function(ev){window.addEventListener(ev,function(){lastAct=Date.now()},{passive:true})});
 if(!reduce)setInterval(function(){if(document.hidden)return;var r=fsec.getBoundingClientRect();if(r.bottom<80||r.top>innerHeight-80)return;var now=Date.now();if(now-lastAct<4000||now-lastStep<4000)return;lastStep=now;fgo(fcur+1)},500);
 
+// FAQ: opening one question closes the others
+$$('.faq details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)$$('.faq details').forEach(function(o){if(o!==d)o.open=false})})});
 // pricing picker
 var pr={stt:0,llm:0,tts:0};
 function ptotal(){var t=0,v={};['stt','llm','tts'].forEach(function(c){var b=$('.po[data-c="'+c+'"][aria-pressed="true"]');v[c]=b?parseFloat(b.dataset.p):0;t+=v[c];var el=$('#pp-'+c);if(el)el.textContent='$'+v[c].toFixed(4)});
