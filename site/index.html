@@ -1347,6 +1347,14 @@ h2 .ha{font-weight:800}h2 .hb{font-weight:300}
 .farrow.off{visibility:hidden;pointer-events:none}
 .faqhead h2 .hb{font-weight:800!important}
 .faq details[open],.faq details:nth-child(n)[open]{background:#2D7A3E!important;color:#fff!important}
+.faq details,.faq details[open]{border-radius:20px!important;interpolate-size:allow-keywords;transition:background-color .3s ease,color .3s ease,border-color .3s ease,box-shadow .3s ease!important}
+.faq details[open],.faq details:nth-child(n)[open]{background:#4CAF5A!important;border-color:#4CAF5A!important;color:#fff!important;box-shadow:none!important}
+.faq details[open] p{color:rgba(255,255,255,.92)!important}
+.faq details::details-content{block-size:0;overflow:clip;transition:block-size .4s cubic-bezier(.2,.7,.2,1),content-visibility .4s allow-discrete}
+.faq details[open]::details-content{block-size:auto}
+.faq summary:after{transition:transform .3s cubic-bezier(.2,.7,.2,1),background-color .3s}
+.faq details[open] summary:after{background:rgba(255,255,255,.22)!important}
+@media(prefers-reduced-motion:reduce){.faq details,.faq details::details-content{transition:none!important}}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
