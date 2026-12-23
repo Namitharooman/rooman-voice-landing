@@ -1308,6 +1308,12 @@ h2 .ha{font-weight:800}h2 .hb{font-weight:300}
 @media(max-width:760px){.fstw{padding:0}.fstw .farrow{top:auto;bottom:-3.4rem;margin-top:0}.fstw .fprev{left:0}.fstw .fnext{right:0}.fctl{margin-top:4.5rem!important}}
 #languages{background:#EFEFEF url(assets/hero-waves.webp) center/cover no-repeat!important}
 .ldoo text{font-weight:700}
+#control .modes{gap:clamp(16px,2vw,28px)!important}
+#control .modes .tab{background:#fff!important;border:1px solid #E4E4E4!important;border-top:3px solid #F49426!important;border-radius:24px!important;padding:clamp(22px,2.4vw,32px)!important;box-shadow:0 10px 30px rgba(26,28,30,.06)!important}
+.builtby{position:fixed;right:18px;bottom:18px;z-index:60;display:inline-flex;align-items:center;gap:10px;padding:9px 16px 9px 18px;border-radius:999px;background:#fff;border:1px solid #E4E4E4;box-shadow:0 6px 22px rgba(26,28,30,.14);color:#444748;font-size:.9rem;font-weight:500;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.builtby:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(26,28,30,.2)}
+.builtby img{height:22px;width:auto;display:block}
+@media(max-width:860px){.builtby{right:12px;bottom:84px;padding:7px 12px;font-size:.8rem}.builtby img{height:18px}}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
@@ -1386,6 +1392,7 @@ h2 .ha{font-weight:800}h2 .hb{font-weight:300}
 <img class="wm" src="assets/Rooman_Wordmark_Watermark.svg" alt="" aria-hidden="true" width="1328" height="275">
 <p class="cf-legal">© 2026 Rooman Technologies Limited · Bengaluru, India</p>
 </div></footer>
+<a class="builtby" href="https://www.rooman.com/" target="_blank" rel="noopener" aria-label="Built by Rooman Technologies"><span>Built by</span><img src="assets/Rooman_Logo_Colour_1048px.png" alt="Rooman" height="22"></a>
 <div class="mobile-demo" id="mobDemo"><a class="btn btn-primary" href="https://voice.rooman.com/#talk" data-demo>Talk to it now</a></div>
 <script>
 (function(){
