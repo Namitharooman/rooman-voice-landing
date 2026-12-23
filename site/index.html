@@ -1419,6 +1419,9 @@ footer.cfoot{position:relative;padding:15px 0 20px}
  .foot-panel{border-radius:40px}
  .foot-low{padding:40px 24px 24px}
 }
+/* keep the last footer links clear of the fixed mobile demo bar */
+@media(max-width:760px){footer.cfoot{padding-bottom:calc(84px + env(safe-area-inset-bottom))}}
+@media(max-width:359px){footer.cfoot{padding-bottom:calc(108px + env(safe-area-inset-bottom))}}
 </style>
 </head>
 <body>
