@@ -1344,6 +1344,18 @@ h2 .ha{font-weight:800}h2 .hb{font-weight:300}
 #control .modes .tab:nth-child(2){background:#F9D460!important}
 #control .modes .tab:nth-child(3){background:#7DCA86!important}
 #control .modes .tab .d,#control .modes .tab:before{color:var(--ink)!important}
+.farrow.off{visibility:hidden;pointer-events:none}
+.faqhead h2 .hb{font-weight:800!important}
+.faq details[open],.faq details:nth-child(n)[open]{background:#2D7A3E!important;color:#fff!important}
+.faq details,.faq details[open]{border-radius:20px!important;interpolate-size:allow-keywords;transition:background-color .3s ease,color .3s ease,border-color .3s ease,box-shadow .3s ease!important}
+.faq details[open],.faq details:nth-child(n)[open]{background:#4CAF5A!important;border-color:#4CAF5A!important;color:#fff!important;box-shadow:none!important}
+.faq details[open] p{color:rgba(255,255,255,.92)!important}
+.faq details::details-content{block-size:0;overflow:clip;transition:block-size .4s cubic-bezier(.2,.7,.2,1),content-visibility .4s allow-discrete}
+.faq details[open]::details-content{block-size:auto}
+.faq summary:after{transition:transform .3s cubic-bezier(.2,.7,.2,1),background-color .3s}
+.faq details[open] summary:after{background:rgba(255,255,255,.22)!important}
+@media(prefers-reduced-motion:reduce){.faq details,.faq details::details-content{transition:none!important}}
+.faq summary:after,.faq details[open] summary:after{background:none!important;border-radius:0!important;width:auto!important;height:auto!important;font-size:1.9rem!important;font-weight:300!important;line-height:1!important;color:inherit!important;box-shadow:none!important}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
@@ -1500,7 +1512,8 @@ FD.forEach(function(d,j){var el=document.createElement('div');el.className='fit'
 function fset(i){if(i===fcur)return;fcur=i;
  fit.forEach(function(el,j){el.classList.toggle('on',j===i)});
  var sc=fit[i].querySelector('.fscn');sc.innerHTML='<div class="scn">'+SC[i]()+'</div>';
- fb.forEach(function(b,k){b.firstChild.style.transform='scaleX('+(k<=i?1:0)+')';b.setAttribute('aria-current',k===i?'true':'false')})}
+ fb.forEach(function(b,k){b.firstChild.style.transform='scaleX('+(k<=i?1:0)+')';b.setAttribute('aria-current',k===i?'true':'false')});
+ var _p=$('.fprev'),_n=$('.fnext');if(_p)_p.classList.toggle('off',i===0);if(_n)_n.classList.toggle('off',i===FD.length-1)}
 function fgo(k){var N=FD.length;fset((k+N)%N)}
 fb.forEach(function(b,k){b.addEventListener('click',function(){fgo(k)})});
 var fpv=$('.fprev'),fnx=$('.fnext');
@@ -1511,6 +1524,8 @@ var lastAct=Date.now(),lastStep=0;
 ['wheel','touchstart','touchmove','keydown','pointerdown','click','mousemove','scroll'].forEach(function(ev){window.addEventListener(ev,function(){lastAct=Date.now()},{passive:true})});
 if(!reduce)setInterval(function(){if(document.hidden)return;var r=fsec.getBoundingClientRect();if(r.bottom<80||r.top>innerHeight-80)return;var now=Date.now();if(now-lastAct<4000||now-lastStep<4000)return;lastStep=now;fgo(fcur+1)},500);
 
+// FAQ: opening one question closes the others
+$$('.faq details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)$$('.faq details').forEach(function(o){if(o!==d)o.open=false})})});
 // pricing picker
 var pr={stt:0,llm:0,tts:0};
 function ptotal(){var t=0,v={};['stt','llm','tts'].forEach(function(c){var b=$('.po[data-c="'+c+'"][aria-pressed="true"]');v[c]=b?parseFloat(b.dataset.p):0;t+=v[c];var el=$('#pp-'+c);if(el)el.textContent='$'+v[c].toFixed(4)});
