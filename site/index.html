@@ -1288,6 +1288,12 @@ h2 .ha{font-weight:800}h2 .hb{font-weight:300}
 @keyframes wvb{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.35)}}
 @media(max-width:860px){.dd.d2{width:96px}.dd.d1,.dd.d3,.dd.d4{width:52px}}
 @media(prefers-reduced-motion:reduce){.dd .wvb{animation:none}}
+.hero .orbstage{display:none!important}
+.hero .hero-grid{grid-template-columns:1fr!important;justify-items:center;text-align:center}
+.hero .hero-grid>div{display:flex;flex-direction:column;align-items:center;max-width:min(60rem,100%)}
+.hero h1{font-size:clamp(2.8rem,7vw,6rem)!important}
+.hero .lede{margin-left:auto;margin-right:auto;max-width:40em!important}
+.hero .cta{justify-content:center}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
