@@ -1351,6 +1351,10 @@ h2 .ha{font-weight:800}h2 .hb{font-weight:300}
 .faq details[open] summary:after{background:rgba(255,255,255,.22)!important}
 @media(prefers-reduced-motion:reduce){.faq details,.faq details::details-content{transition:none!important}}
 .faq summary:after,.faq details[open] summary:after{background:none!important;border-radius:0!important;width:auto!important;height:auto!important;font-size:1.9rem!important;font-weight:300!important;line-height:1!important;color:inherit!important;box-shadow:none!important}
+.btn-mic{display:inline-flex;align-items:center;gap:.6rem}
+.btn-mic .bmic{width:1.35rem;height:1.35rem;flex:none;transform-origin:50% 100%;animation:micnod 2.8s ease-in-out infinite}
+@keyframes micnod{0%,60%,100%{transform:scale(1)}72%{transform:scale(1.18)}84%{transform:scale(.96)}}
+@media(prefers-reduced-motion:reduce){.btn-mic .bmic{animation:none}}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
@@ -1436,7 +1440,7 @@ footer.cfoot{position:relative;padding:15px 0 20px}
 <div class="hpills" aria-hidden="true"><span class="hpl q1" style="--bg:#F79E33;--fg:#1A1C1E;--i:0">Calls</span><span class="hpl q2" style="--bg:#508CCC;--fg:#1A1C1E;--i:1">Leads</span><span class="hpl q3" style="--bg:#E85338;--fg:#1A1C1E;--i:2">Transcripts</span><span class="hpl q4" style="--bg:#6D73C2;--fg:#fff;--i:3">CRM</span><span class="hpl q5" style="--bg:#2D7A3E;--fg:#fff;--i:4">Next steps</span><span class="hpl q6" style="--bg:#272B69;--fg:#fff;--i:5">Scores</span><span class="hpl q7" style="--bg:#F9D460;--fg:#1A1C1E;--i:6">Callbacks</span><span class="hpl q8" style="--bg:#7DCA86;--fg:#1A1C1E;--i:7">Languages</span><span class="hpl q9" style="--bg:#508CCC;--fg:#1A1C1E;--i:8">Recordings</span><span class="hpl q10" style="--bg:#E85338;--fg:#1A1C1E;--i:9">WhatsApp</span><span class="hpl q11" style="--bg:#272B69;--fg:#fff;--i:10">Appointments</span><span class="hpl q12" style="--bg:#F79E33;--fg:#1A1C1E;--i:11">Follow-ups</span><span class="hpl q13" style="--bg:#2D7A3E;--fg:#fff;--i:12">Intent</span></div><div class="wrap hero-grid"><div>
 <h1><span class="h-bold">Your own</span> <span class="h-light">voice <span class="hl">agent</span></span></h1>
 <p class="lede">A voice agent with built-in CRM. It calls your leads and answers your line in your preferred language, then writes down every word, score and next step for your team.</p>
-<div class="cta"><a class="btn btn-primary ring-pulse" href="https://voice.rooman.com/#talk" data-demo>Talk to it now</a></div>
+<div class="cta"><a class="btn btn-primary ring-pulse btn-mic" href="https://voice.rooman.com/#talk" data-demo><svg class="bmic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8.5 21h7"/></svg><span>Talk to it now</span></a></div>
 </div>
 <div class="stage orbstage" aria-hidden="true"><div class="orbwrap">
 <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
