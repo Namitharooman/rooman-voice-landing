@@ -1383,6 +1383,8 @@ h2 .ha{font-weight:800}h2 .hb{font-weight:300}
 #languages .gbg .m4{opacity:1}
 .ldoo.dk g[transform="translate(1086 236)"]{display:none}
 @media(prefers-reduced-motion:reduce){#languages .gbg ellipse{animation:none}}
+.builtby{transition:opacity .3s ease,transform .3s ease,box-shadow .2s}
+.builtby.gone{opacity:0;transform:translateY(12px);pointer-events:none}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
@@ -1770,6 +1772,10 @@ if(!reduce)setInterval(function(){if(document.hidden)return;var r=fsec.getBoundi
 
 // FAQ: opening one question closes the others
 $$('.faq details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)$$('.faq details').forEach(function(o){if(o!==d)o.open=false})})});
+// 'Built by' pill: visible until the footer starts
+(function(){var pill=$('.builtby'),ft=$('footer.cfoot')||$('footer');if(!pill||!ft)return;var tick=false;function chk(){tick=false;var top=ft.getBoundingClientRect().top;pill.classList.toggle('gone',top<innerHeight-pill.offsetHeight-24)}
+function req(){if(!tick){tick=true;requestAnimationFrame(chk)}}
+addEventListener('scroll',req,{passive:true});addEventListener('resize',req);chk()})();
 // pricing picker
 var pr={stt:0,llm:0,tts:0};
 function ptotal(){var t=0,v={};['stt','llm','tts'].forEach(function(c){var b=$('.po[data-c="'+c+'"][aria-pressed="true"]');v[c]=b?parseFloat(b.dataset.p):0;t+=v[c];var el=$('#pp-'+c);if(el)el.textContent='$'+v[c].toFixed(4)});
